@@ -1,17 +1,37 @@
 {
-  "generated_at": "2026-11-19T10:12:12.590449Z",
+  "generated_at": "2026-11-23T10:40:11.580416Z",
   "window_hours": 168,
   "total_items": 20,
   "items": [
     {
       "story_id": "story_91992ed9f82d",
-      "title": "Codex CLI 0.170.0",
+      "title": "Codex CLI 0.171.0",
       "url": "https://developers.openai.com/codex/changelog",
       "summary": "",
       "primary_url": "https://developers.openai.com/codex/changelog",
       "source": "OpenAI Codex Changelog",
       "source_name": "Official AI Updates",
       "sources": [
+        {
+          "id": "76878f2544fbf81719114d7b092f324572f3c7c3",
+          "title": "Codex CLI 0.171.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-20T00:00:00Z",
+          "summary": null
+        },
+        {
+          "id": "895eb7cca035ad5a37f592361cb2e53882fa75ae",
+          "title": "ChatGPT for iOS 1.2026.314",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-18T00:00:00Z",
+          "summary": null
+        },
         {
           "id": "efc60cb72c289f6ae02fe662e885fe0843d932e3",
           "title": "Codex CLI 0.170.0",
@@ -40,26 +60,6 @@
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-11-17T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "aff218038415ee87812e41136d03188eae6f9248",
-          "title": "Codex CLI 0.168.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-13T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "ca218b41e4defe86f033e3116698e1f72c7ff25f",
-          "title": "Codex CLI 0.169.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-13T00:00:00Z",
           "summary": null
         }
       ],
@@ -69,6 +69,26 @@
       ],
       "items": [
         {
+          "id": "76878f2544fbf81719114d7b092f324572f3c7c3",
+          "title": "Codex CLI 0.171.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-20T00:00:00Z",
+          "summary": null
+        },
+        {
+          "id": "895eb7cca035ad5a37f592361cb2e53882fa75ae",
+          "title": "ChatGPT for iOS 1.2026.314",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-18T00:00:00Z",
+          "summary": null
+        },
+        {
           "id": "efc60cb72c289f6ae02fe662e885fe0843d932e3",
           "title": "Codex CLI 0.170.0",
           "url": "https://developers.openai.com/codex/changelog",
@@ -97,39 +117,19 @@
           "site_id": "official_ai",
           "published_at": "2026-11-17T00:00:00Z",
           "summary": null
-        },
-        {
-          "id": "aff218038415ee87812e41136d03188eae6f9248",
-          "title": "Codex CLI 0.168.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-13T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "ca218b41e4defe86f033e3116698e1f72c7ff25f",
-          "title": "Codex CLI 0.169.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-13T00:00:00Z",
-          "summary": null
         }
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.8958,
-      "importance": 0.8958,
-      "importance_score": 0.8958,
+      "score": 0.8406,
+      "importance": 0.8406,
+      "importance_score": 0.8406,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.6102,
+        "recency": 0.3031,
         "story_heat": 1.0
       },
       "category": "official",
@@ -139,11 +139,11 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-13T00:00:00Z",
-      "latest_at": "2026-11-18T00:00:00Z",
+      "earliest_at": "2026-11-17T00:00:00Z",
+      "latest_at": "2026-11-20T00:00:00Z",
       "primary_item": {
-        "id": "efc60cb72c289f6ae02fe662e885fe0843d932e3",
-        "title": "Codex CLI 0.170.0",
+        "id": "76878f2544fbf81719114d7b092f324572f3c7c3",
+        "title": "Codex CLI 0.171.0",
         "url": "https://developers.openai.com/codex/changelog",
         "summary": "",
         "source": "OpenAI Codex Changelog",
@@ -151,22 +151,262 @@
       }
     },
     {
-      "story_id": "story_f6cf8ded0e75",
-      "title": "GitHub Copilot 中的 Gemini 4 Neon / Gemini 4 Neon in GitHub Copilot",
-      "url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
+      "story_id": "story_ccaf854de25c",
+      "title": "90 分钟全 AI 造出的故事片上线三家卫视：深圳首部 AIGC 电影长片《奇妙连接》没有一台实景摄像机",
+      "url": "https://www.aibase.com/news/32479",
       "summary": "",
-      "primary_url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
+      "primary_url": "https://www.aibase.com/news/32479",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0c9e0bd8de412913b9c97850bde42f78e4005db7",
+          "title": "90 分钟全 AI 造出的故事片上线三家卫视：深圳首部 AIGC 电影长片《奇妙连接》没有一台实景摄像机",
+          "url": "https://www.aibase.com/news/32479",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": null
+        },
+        {
+          "id": "1d0c4595a26368dbf9c0846169436917175d7f66",
+          "title": "90 分钟全 AI 造出的故事片上线三家卫视：深圳首部 AIGC 电影长片《奇妙连接》没有一台实景摄像机",
+          "url": "https://www.aibase.com/zh/news/32479",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null,
+          "summary": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "0c9e0bd8de412913b9c97850bde42f78e4005db7",
+          "title": "90 分钟全 AI 造出的故事片上线三家卫视：深圳首部 AIGC 电影长片《奇妙连接》没有一台实景摄像机",
+          "url": "https://www.aibase.com/news/32479",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": null
+        },
+        {
+          "id": "1d0c4595a26368dbf9c0846169436917175d7f66",
+          "title": "90 分钟全 AI 造出的故事片上线三家卫视：深圳首部 AIGC 电影长片《奇妙连接》没有一台实景摄像机",
+          "url": "https://www.aibase.com/zh/news/32479",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null,
+          "summary": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-23T10:40:11.580416Z",
+      "latest_at": "2026-11-23T10:40:11.580416Z",
+      "primary_item": {
+        "id": "0c9e0bd8de412913b9c97850bde42f78e4005db7",
+        "title": "90 分钟全 AI 造出的故事片上线三家卫视：深圳首部 AIGC 电影长片《奇妙连接》没有一台实景摄像机",
+        "url": "https://www.aibase.com/news/32479",
+        "summary": "",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_de5cd1a6d51d",
+      "title": "困惑与智慧 / Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence",
+      "summary": "",
+      "primary_url": "https://openai.com/index/perplexity-and-intelligence",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "81f59ef87b5ab16def75e856634cf8a774fa114d",
+          "title": "困惑与智慧 / Perplexity and Intelligence",
+          "url": "https://openai.com/index/perplexity-and-intelligence",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-22T00:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "81f59ef87b5ab16def75e856634cf8a774fa114d",
+          "title": "困惑与智慧 / Perplexity and Intelligence",
+          "url": "https://openai.com/index/perplexity-and-intelligence",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-22T00:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7811,
+      "importance": 0.7811,
+      "importance_score": 0.7811,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.6061,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-22T00:00:00Z",
+      "latest_at": "2026-11-22T00:00:00Z",
+      "primary_item": {
+        "id": "81f59ef87b5ab16def75e856634cf8a774fa114d",
+        "title": "困惑与智慧 / Perplexity and Intelligence",
+        "url": "https://openai.com/index/perplexity-and-intelligence",
+        "summary": "",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_178867387843",
+      "title": "一台被黑客“晒”上网的攻击工具，暴露了 AI 作案的全过程",
+      "url": "https://www.aibase.com/news/32477",
+      "summary": "",
+      "primary_url": "https://www.aibase.com/news/32477",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c24ae4325f31c09636c53104e259e9ded470d681",
+          "title": "一台被黑客“晒”上网的攻击工具，暴露了 AI 作案的全过程",
+          "url": "https://www.aibase.com/news/32477",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": null
+        },
+        {
+          "id": "d3da0595c59eb445a24870cc44e3a62b7fcbb0a9",
+          "title": "一台被黑客「晒」上网的攻击工具，暴露了 AI 作案的全过程",
+          "url": "https://www.aibase.com/zh/news/32477",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null,
+          "summary": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "c24ae4325f31c09636c53104e259e9ded470d681",
+          "title": "一台被黑客“晒”上网的攻击工具，暴露了 AI 作案的全过程",
+          "url": "https://www.aibase.com/news/32477",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": null
+        },
+        {
+          "id": "d3da0595c59eb445a24870cc44e3a62b7fcbb0a9",
+          "title": "一台被黑客「晒」上网的攻击工具，暴露了 AI 作案的全过程",
+          "url": "https://www.aibase.com/zh/news/32477",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null,
+          "summary": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-23T10:40:11.580416Z",
+      "latest_at": "2026-11-23T10:40:11.580416Z",
+      "primary_item": {
+        "id": "c24ae4325f31c09636c53104e259e9ded470d681",
+        "title": "一台被黑客“晒”上网的攻击工具，暴露了 AI 作案的全过程",
+        "url": "https://www.aibase.com/news/32477",
+        "summary": "",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_2f9d0bc4d147",
+      "title": "Security advisory permissions are now generally available",
+      "url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available",
+      "summary": "",
+      "primary_url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "58abe610dbb1b89a9b80026ca696a32bb36f2caa",
-          "title": "GitHub Copilot 中的 Gemini 4 Neon / Gemini 4 Neon in GitHub Copilot",
-          "url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
+          "id": "7237f9ed3a6b2c780a810c45d8d7bb841f31b6c5",
+          "title": "Security advisory permissions are now generally available",
+          "url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T21:49:21Z",
+          "published_at": "2026-11-20T21:49:29Z",
           "summary": null
         }
       ],
@@ -176,63 +416,62 @@
       ],
       "items": [
         {
-          "id": "58abe610dbb1b89a9b80026ca696a32bb36f2caa",
-          "title": "GitHub Copilot 中的 Gemini 4 Neon / Gemini 4 Neon in GitHub Copilot",
-          "url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
+          "id": "7237f9ed3a6b2c780a810c45d8d7bb841f31b6c5",
+          "title": "Security advisory permissions are now generally available",
+          "url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T21:49:21Z",
+          "published_at": "2026-11-20T21:49:29Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8305,
-      "importance": 0.8305,
-      "importance_score": 0.8305,
+      "score": 0.7388,
+      "importance": 0.7388,
+      "importance_score": 0.7388,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8363,
+        "ai_relevance": 0.87,
+        "recency": 0.4153,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-18T21:49:21Z",
-      "latest_at": "2026-11-18T21:49:21Z",
+      "earliest_at": "2026-11-20T21:49:29Z",
+      "latest_at": "2026-11-20T21:49:29Z",
       "primary_item": {
-        "id": "58abe610dbb1b89a9b80026ca696a32bb36f2caa",
-        "title": "GitHub Copilot 中的 Gemini 4 Neon / Gemini 4 Neon in GitHub Copilot",
-        "url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
+        "id": "7237f9ed3a6b2c780a810c45d8d7bb841f31b6c5",
+        "title": "Security advisory permissions are now generally available",
+        "url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available",
         "summary": "",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_f689168723dc",
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+      "story_id": "story_211fbe8009a4",
+      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
       "summary": "",
-      "primary_url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+      "primary_url": "https://huggingface.co/blog/harness-adapters-at-scale",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "a8b477ba2071a7d07821be1f07b3f7f15e75cf3d",
-          "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-          "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+          "id": "25cde7d66733c018c6413fe35d399536536197d4",
+          "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+          "url": "https://huggingface.co/blog/harness-adapters-at-scale",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T19:54:56Z",
+          "published_at": "2026-11-20T00:00:00Z",
           "summary": null
         }
       ],
@@ -242,217 +481,149 @@
       ],
       "items": [
         {
-          "id": "a8b477ba2071a7d07821be1f07b3f7f15e75cf3d",
-          "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-          "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+          "id": "25cde7d66733c018c6413fe35d399536536197d4",
+          "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+          "url": "https://huggingface.co/blog/harness-adapters-at-scale",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T19:54:56Z",
+          "published_at": "2026-11-20T00:00:00Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8264,
-      "importance": 0.8264,
-      "importance_score": 0.8264,
+      "score": 0.7346,
+      "importance": 0.7346,
+      "importance_score": 0.7346,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8136,
+        "recency": 0.3031,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-18T19:54:56Z",
-      "latest_at": "2026-11-18T19:54:56Z",
+      "earliest_at": "2026-11-20T00:00:00Z",
+      "latest_at": "2026-11-20T00:00:00Z",
       "primary_item": {
-        "id": "a8b477ba2071a7d07821be1f07b3f7f15e75cf3d",
-        "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-        "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+        "id": "25cde7d66733c018c6413fe35d399536536197d4",
+        "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+        "url": "https://huggingface.co/blog/harness-adapters-at-scale",
         "summary": "",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_b898a1b2127c",
-      "title": "Gemini 4 Neon 简介 / Introducing Gemini 4 Neon",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
+      "story_id": "story_60b564592090",
+      "title": "新款深蓝 L07 定档广州车展：800V 平台全系上激光雷达，豆包大模型把语音“喊”出座舱",
+      "url": "https://www.aibase.com/news/32480",
       "summary": "",
-      "primary_url": "https://deepmind.google/blog/introducing-gemini-4-neon",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
+      "primary_url": "https://www.aibase.com/news/32480",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "4dec27a174458fb924c93975be1ddec17839441f",
-          "title": "Gemini 4 Neon 简介 / Introducing Gemini 4 Neon",
-          "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T21:35:43Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "4dec27a174458fb924c93975be1ddec17839441f",
-          "title": "Gemini 4 Neon 简介 / Introducing Gemini 4 Neon",
-          "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T21:35:43Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.822,
-      "importance": 0.822,
-      "importance_score": 0.822,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8335,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-18T21:35:43Z",
-      "latest_at": "2026-11-18T21:35:43Z",
-      "primary_item": {
-        "id": "4dec27a174458fb924c93975be1ddec17839441f",
-        "title": "Gemini 4 Neon 简介 / Introducing Gemini 4 Neon",
-        "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
-        "summary": "",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_c7d3ecb00643",
-      "title": "利用 OpenAI 模型推动芯片设计发展 / Advancing chip design with OpenAI models",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "summary": "",
-      "primary_url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c6055c08c4cbd326dbf4d06378104b424189a16e",
-          "title": "利用 OpenAI 模型推动芯片设计发展 / Advancing chip design with OpenAI models",
-          "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T00:00:00Z",
+          "id": "0bb0f050d03466962346bf62d1c1151fd5156d25",
+          "title": "新款深蓝 L07 定档广州车展：800V 平台全系上激光雷达，豆包大模型把语音“喊”出座舱",
+          "url": "https://www.aibase.com/news/32480",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-23T10:40:11.580416Z",
           "summary": null
         },
         {
-          "id": "730aca89915eec1e31980d077c39e0de618fa40b",
-          "title": "利用 OpenAI 模型推动芯片设计发展",
-          "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-18T21:51:51.423000Z",
+          "id": "02687956fe86f203d22330d92347a0cae5345f59",
+          "title": "新款深蓝 L07 定档广州车展：800V 平台全系上激光雷达，豆包大模型把语音「喊」出座舱",
+          "url": "https://www.aibase.com/zh/news/32480",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null,
           "summary": null
         }
       ],
       "source_count": 2,
       "source_names": [
-        "OpenAI News",
-        "openai.com"
+        "AIbase",
+        "Readhub · AI"
       ],
       "items": [
         {
-          "id": "c6055c08c4cbd326dbf4d06378104b424189a16e",
-          "title": "利用 OpenAI 模型推动芯片设计发展 / Advancing chip design with OpenAI models",
-          "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T00:00:00Z",
+          "id": "0bb0f050d03466962346bf62d1c1151fd5156d25",
+          "title": "新款深蓝 L07 定档广州车展：800V 平台全系上激光雷达，豆包大模型把语音“喊”出座舱",
+          "url": "https://www.aibase.com/news/32480",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-23T10:40:11.580416Z",
           "summary": null
         },
         {
-          "id": "730aca89915eec1e31980d077c39e0de618fa40b",
-          "title": "利用 OpenAI 模型推动芯片设计发展",
-          "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-18T21:51:51.423000Z",
+          "id": "02687956fe86f203d22330d92347a0cae5345f59",
+          "title": "新款深蓝 L07 定档广州车展：800V 平台全系上激光雷达，豆包大模型把语音「喊」出座舱",
+          "url": "https://www.aibase.com/zh/news/32480",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null,
           "summary": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8128,
-      "importance": 0.8128,
-      "importance_score": 0.8128,
-      "importance_label": "官方更新",
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.6102,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.25
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-18T00:00:00Z",
-      "latest_at": "2026-11-18T21:51:51.423000Z",
+      "earliest_at": "2026-11-23T10:40:11.580416Z",
+      "latest_at": "2026-11-23T10:40:11.580416Z",
       "primary_item": {
-        "id": "c6055c08c4cbd326dbf4d06378104b424189a16e",
-        "title": "利用 OpenAI 模型推动芯片设计发展 / Advancing chip design with OpenAI models",
-        "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+        "id": "0bb0f050d03466962346bf62d1c1151fd5156d25",
+        "title": "新款深蓝 L07 定档广州车展：800V 平台全系上激光雷达，豆包大模型把语音“喊”出座舱",
+        "url": "https://www.aibase.com/news/32480",
         "summary": "",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_8e6075d168e0",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+      "story_id": "story_b00f82b6db94",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
       "summary": "",
-      "primary_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
       "source": "Google AI Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "01bbb3da677fc66ce497b2560eb90f45c6f60ffb",
-          "title": "The Gemini app is now available on lower-memory Android devices.",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+          "id": "444177bedc11242e1974b553efabf05c74e3673c",
+          "title": "Introducing Tool Retrieval in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T17:00:00Z",
+          "published_at": "2026-11-19T18:00:00Z",
           "summary": null
         }
       ],
@@ -462,129 +633,62 @@
       ],
       "items": [
         {
-          "id": "01bbb3da677fc66ce497b2560eb90f45c6f60ffb",
-          "title": "The Gemini app is now available on lower-memory Android devices.",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+          "id": "444177bedc11242e1974b553efabf05c74e3673c",
+          "title": "Introducing Tool Retrieval in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T17:00:00Z",
+          "published_at": "2026-11-19T18:00:00Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8124,
-      "importance": 0.8124,
-      "importance_score": 0.8124,
+      "score": 0.728,
+      "importance": 0.728,
+      "importance_score": 0.728,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.78,
+        "ai_relevance": 0.94,
+        "recency": 0.2779,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-18T17:00:00Z",
-      "latest_at": "2026-11-18T17:00:00Z",
+      "earliest_at": "2026-11-19T18:00:00Z",
+      "latest_at": "2026-11-19T18:00:00Z",
       "primary_item": {
-        "id": "01bbb3da677fc66ce497b2560eb90f45c6f60ffb",
-        "title": "The Gemini app is now available on lower-memory Android devices.",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+        "id": "444177bedc11242e1974b553efabf05c74e3673c",
+        "title": "Introducing Tool Retrieval in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
         "summary": "",
         "source": "Google AI Blog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_75623b38e68b",
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+      "story_id": "story_8f3afc444413",
+      "title": "GitHub Enterprise Server 3.23 release candidate",
+      "url": "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate",
       "summary": "",
-      "primary_url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "24345071d1f63c1884389530f3e0dd8f95bebab7",
-          "title": "Why your fine-tuning job takes longer than the FLOPs say",
-          "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T18:53:43Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "24345071d1f63c1884389530f3e0dd8f95bebab7",
-          "title": "Why your fine-tuning job takes longer than the FLOPs say",
-          "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T18:53:43Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8243,
-      "importance": 0.8243,
-      "importance_score": 0.8243,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8017,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-18T18:53:43Z",
-      "latest_at": "2026-11-18T18:53:43Z",
-      "primary_item": {
-        "id": "24345071d1f63c1884389530f3e0dd8f95bebab7",
-        "title": "Why your fine-tuning job takes longer than the FLOPs say",
-        "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-        "summary": "",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_cc3b86f9d99d",
-      "title": "将 Supabase、Box、Calendly 等连接到 Copilot / Connect Supabase, Box, Calendly, and more to Copilot",
-      "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
-      "summary": "",
-      "primary_url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
+      "primary_url": "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "61f244c74165d3b45250a78f7c3a3d23f2a91bb8",
-          "title": "将 Supabase、Box、Calendly 等连接到 Copilot / Connect Supabase, Box, Calendly, and more to Copilot",
-          "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
+          "id": "2d2c3114d1b50d1c68a55c9fd985f46ad4180ff0",
+          "title": "GitHub Enterprise Server 3.23 release candidate",
+          "url": "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T22:04:50Z",
+          "published_at": "2026-11-20T20:41:26Z",
           "summary": null
         }
       ],
@@ -594,457 +698,322 @@
       ],
       "items": [
         {
-          "id": "61f244c74165d3b45250a78f7c3a3d23f2a91bb8",
-          "title": "将 Supabase、Box、Calendly 等连接到 Copilot / Connect Supabase, Box, Calendly, and more to Copilot",
-          "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
+          "id": "2d2c3114d1b50d1c68a55c9fd985f46ad4180ff0",
+          "title": "GitHub Enterprise Server 3.23 release candidate",
+          "url": "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T22:04:50Z",
+          "published_at": "2026-11-20T20:41:26Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8231,
-      "importance": 0.8231,
-      "importance_score": 0.8231,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8394,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-18T22:04:50Z",
-      "latest_at": "2026-11-18T22:04:50Z",
-      "primary_item": {
-        "id": "61f244c74165d3b45250a78f7c3a3d23f2a91bb8",
-        "title": "将 Supabase、Box、Calendly 等连接到 Copilot / Connect Supabase, Box, Calendly, and more to Copilot",
-        "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
-        "summary": "",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_a13089c51ba4",
-      "title": "DeepSeek调整API定价策略:服务端搜索与网页抓取正式免除单独计费",
-      "url": "https://www.aibase.com/news/32403",
-      "summary": "",
-      "primary_url": "https://www.aibase.com/news/32403",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e8dd6473d485588f233e0d235d598a127c18fdac",
-          "title": "DeepSeek调整API定价策略:服务端搜索与网页抓取正式免除单独计费",
-          "url": "https://www.aibase.com/news/32403",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-19T10:12:12.590449Z",
-          "summary": null
-        },
-        {
-          "id": "19c28103d8b9cd8a76134af34e0fe4d12edc5034",
-          "title": "DeepSeek 调整 API 定价策略：服务端搜索与网页抓取正式免除单独计费",
-          "url": "https://www.aibase.com/zh/news/32403",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "e8dd6473d485588f233e0d235d598a127c18fdac",
-          "title": "DeepSeek调整API定价策略:服务端搜索与网页抓取正式免除单独计费",
-          "url": "https://www.aibase.com/news/32403",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-19T10:12:12.590449Z",
-          "summary": null
-        },
-        {
-          "id": "19c28103d8b9cd8a76134af34e0fe4d12edc5034",
-          "title": "DeepSeek 调整 API 定价策略：服务端搜索与网页抓取正式免除单独计费",
-          "url": "https://www.aibase.com/zh/news/32403",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7926,
-      "importance": 0.7926,
-      "importance_score": 0.7926,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-19T10:12:12.590449Z",
-      "latest_at": "2026-11-19T10:12:12.590449Z",
-      "primary_item": {
-        "id": "e8dd6473d485588f233e0d235d598a127c18fdac",
-        "title": "DeepSeek调整API定价策略:服务端搜索与网页抓取正式免除单独计费",
-        "url": "https://www.aibase.com/news/32403",
-        "summary": "",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_53f2a14376dd",
-      "title": "Inside the Codex sandbox",
-      "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "summary": "",
-      "primary_url": "https://openai.com/index/inside-the-codex-sandbox",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "efeccecd89af4bc0483ba6dba779d51d7fca9ed0",
-          "title": "Inside the Codex sandbox",
-          "url": "https://openai.com/index/inside-the-codex-sandbox",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T08:00:00Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "efeccecd89af4bc0483ba6dba779d51d7fca9ed0",
-          "title": "Inside the Codex sandbox",
-          "url": "https://openai.com/index/inside-the-codex-sandbox",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T08:00:00Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8093,
-      "importance": 0.8093,
-      "importance_score": 0.8093,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.685,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-18T08:00:00Z",
-      "latest_at": "2026-11-18T08:00:00Z",
-      "primary_item": {
-        "id": "efeccecd89af4bc0483ba6dba779d51d7fca9ed0",
-        "title": "Inside the Codex sandbox",
-        "url": "https://openai.com/index/inside-the-codex-sandbox",
-        "summary": "",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_50e3ea47cbae",
-      "title": "Genie 4 is now available",
-      "url": "https://deepmind.google/blog/genie-4-is-now-available",
-      "summary": "",
-      "primary_url": "https://deepmind.google/blog/genie-4-is-now-available",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "725506b42b16c18702103415e53d51ff53358fc5",
-          "title": "Genie 4 is now available",
-          "url": "https://deepmind.google/blog/genie-4-is-now-available",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T18:13:42Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "725506b42b16c18702103415e53d51ff53358fc5",
-          "title": "Genie 4 is now available",
-          "url": "https://deepmind.google/blog/genie-4-is-now-available",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T18:13:42Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8069,
-      "importance": 0.8069,
-      "importance_score": 0.8069,
+      "score": 0.7375,
+      "importance": 0.7375,
+      "importance_score": 0.7375,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.794,
+        "recency": 0.4086,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-18T18:13:42Z",
-      "latest_at": "2026-11-18T18:13:42Z",
+      "earliest_at": "2026-11-20T20:41:26Z",
+      "latest_at": "2026-11-20T20:41:26Z",
       "primary_item": {
-        "id": "725506b42b16c18702103415e53d51ff53358fc5",
-        "title": "Genie 4 is now available",
-        "url": "https://deepmind.google/blog/genie-4-is-now-available",
+        "id": "2d2c3114d1b50d1c68a55c9fd985f46ad4180ff0",
+        "title": "GitHub Enterprise Server 3.23 release candidate",
+        "url": "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate",
         "summary": "",
-        "source": "Google DeepMind",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_cb1d8f8bc84f",
-      "title": "Put Gemini to work for you",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
+      "story_id": "story_3ea993db7e3c",
+      "title": "Combatting adversarial distillation",
+      "url": "https://openai.com/index/combatting-adversarial-distillation",
       "summary": "",
-      "primary_url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
-      "source": "Google AI Blog",
+      "primary_url": "https://openai.com/index/combatting-adversarial-distillation",
+      "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "4a378f6b72054358b31864e91b25bbacf73993e1",
-          "title": "Put Gemini to work for you",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
-          "source": "Google AI Blog",
+          "id": "2dc91bf67ac1fa3b6b207e89864afed6725256e5",
+          "title": "Combatting adversarial distillation",
+          "url": "https://openai.com/index/combatting-adversarial-distillation",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-17T17:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "eec8f7d98319a4a23ae2b305f11fbf5ad5046664",
-          "title": "谷歌 Gemini 的“任务”个人助理现已免费 / Google Gemini's \"Tasks\" Personal Assistant Is Now Free",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-18T20:20:17Z",
+          "published_at": "2026-11-20T10:00:00Z",
           "summary": null
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Google AI Blog",
-        "Hacker News · 24h最热"
+        "OpenAI News"
       ],
       "items": [
         {
-          "id": "4a378f6b72054358b31864e91b25bbacf73993e1",
-          "title": "Put Gemini to work for you",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
-          "source": "Google AI Blog",
+          "id": "2dc91bf67ac1fa3b6b207e89864afed6725256e5",
+          "title": "Combatting adversarial distillation",
+          "url": "https://openai.com/index/combatting-adversarial-distillation",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-17T17:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "eec8f7d98319a4a23ae2b305f11fbf5ad5046664",
-          "title": "谷歌 Gemini 的“任务”个人助理现已免费 / Google Gemini's \"Tasks\" Personal Assistant Is Now Free",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-18T20:20:17Z",
+          "published_at": "2026-11-20T10:00:00Z",
           "summary": null
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7963,
-      "importance": 0.7963,
-      "importance_score": 0.7963,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.735,
+      "importance": 0.735,
+      "importance_score": 0.735,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.5516,
-        "story_heat": 0.25
+        "recency": 0.3501,
+        "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-17T17:00:00Z",
-      "latest_at": "2026-11-18T20:20:17Z",
+      "earliest_at": "2026-11-20T10:00:00Z",
+      "latest_at": "2026-11-20T10:00:00Z",
       "primary_item": {
-        "id": "4a378f6b72054358b31864e91b25bbacf73993e1",
-        "title": "Put Gemini to work for you",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
+        "id": "2dc91bf67ac1fa3b6b207e89864afed6725256e5",
+        "title": "Combatting adversarial distillation",
+        "url": "https://openai.com/index/combatting-adversarial-distillation",
         "summary": "",
-        "source": "Google AI Blog",
+        "source": "OpenAI News",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_3c315bd2b06e",
-      "title": "“同样任务更便宜更好”：微软公开叫板 Claude 和 ChatGPT",
-      "url": "https://www.aibase.com/news/32415",
+      "story_id": "story_80d31a6dee29",
+      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+      "url": "https://huggingface.co/blog/inkling2mini",
       "summary": "",
-      "primary_url": "https://www.aibase.com/news/32415",
+      "primary_url": "https://huggingface.co/blog/inkling2mini",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "4a5c11918a234fb33203471958054421c3f53925",
+          "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+          "url": "https://huggingface.co/blog/inkling2mini",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-20T00:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "4a5c11918a234fb33203471958054421c3f53925",
+          "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+          "url": "https://huggingface.co/blog/inkling2mini",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-20T00:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7346,
+      "importance": 0.7346,
+      "importance_score": 0.7346,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.3031,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-11-20T00:00:00Z",
+      "latest_at": "2026-11-20T00:00:00Z",
+      "primary_item": {
+        "id": "4a5c11918a234fb33203471958054421c3f53925",
+        "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+        "url": "https://huggingface.co/blog/inkling2mini",
+        "summary": "",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_caeab290c29d",
+      "title": "GLM-5.4 悄然上线 Coding Plan：补齐视觉能力，额度还涨了 1.5 倍",
+      "url": "https://www.aibase.com/news/32472",
+      "summary": "",
+      "primary_url": "https://www.aibase.com/news/32472",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "772527528f3b08d3a348bcfe8b7a8fd832d8ded6",
-          "title": "“同样任务更便宜更好”：微软公开叫板 Claude 和 ChatGPT",
-          "url": "https://www.aibase.com/news/32415",
+          "id": "fdfb4a0a88a73f99f30d9ad66400f17823205728",
+          "title": "GLM-5.4 悄然上线 Coding Plan：补齐视觉能力，额度还涨了 1.5 倍",
+          "url": "https://www.aibase.com/news/32472",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-19T10:12:12.590449Z",
-          "summary": null
-        },
-        {
-          "id": "5b085ad0aad3123d6c13eaa1d7ae3013338d2f22",
-          "title": "同样任务更便宜更好：微软公开叫板 Claude 和 ChatGPT",
-          "url": "https://www.aibase.com/zh/news/32415",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
+          "published_at": "2026-11-23T10:40:11.580416Z",
           "summary": null
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "772527528f3b08d3a348bcfe8b7a8fd832d8ded6",
-          "title": "“同样任务更便宜更好”：微软公开叫板 Claude 和 ChatGPT",
-          "url": "https://www.aibase.com/news/32415",
+          "id": "fdfb4a0a88a73f99f30d9ad66400f17823205728",
+          "title": "GLM-5.4 悄然上线 Coding Plan：补齐视觉能力，额度还涨了 1.5 倍",
+          "url": "https://www.aibase.com/news/32472",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-19T10:12:12.590449Z",
-          "summary": null
-        },
-        {
-          "id": "5b085ad0aad3123d6c13eaa1d7ae3013338d2f22",
-          "title": "同样任务更便宜更好：微软公开叫板 Claude 和 ChatGPT",
-          "url": "https://www.aibase.com/zh/news/32415",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
+          "published_at": "2026-11-23T10:40:11.580416Z",
           "summary": null
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7926,
-      "importance": 0.7926,
-      "importance_score": 0.7926,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
         "recency": 1.0,
-        "story_heat": 0.25
+        "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-19T10:12:12.590449Z",
-      "latest_at": "2026-11-19T10:12:12.590449Z",
+      "earliest_at": "2026-11-23T10:40:11.580416Z",
+      "latest_at": "2026-11-23T10:40:11.580416Z",
       "primary_item": {
-        "id": "772527528f3b08d3a348bcfe8b7a8fd832d8ded6",
-        "title": "“同样任务更便宜更好”：微软公开叫板 Claude 和 ChatGPT",
-        "url": "https://www.aibase.com/news/32415",
+        "id": "fdfb4a0a88a73f99f30d9ad66400f17823205728",
+        "title": "GLM-5.4 悄然上线 Coding Plan：补齐视觉能力，额度还涨了 1.5 倍",
+        "url": "https://www.aibase.com/news/32472",
         "summary": "",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_7e8aaa6e499c",
-      "title": "使用 GitHub CLI 等待拉取请求事件 / Wait for pull request events with GitHub CLI",
-      "url": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli",
+      "story_id": "story_d15c45643214",
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "url": "https://openai.com/business/customer-stories/hebbia",
       "summary": "",
-      "primary_url": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli",
+      "primary_url": "https://openai.com/business/customer-stories/hebbia",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d8b5c1321aebfdcc617a5f81c78222112ec1122b",
+          "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+          "url": "https://openai.com/business/customer-stories/hebbia",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-20T00:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "d8b5c1321aebfdcc617a5f81c78222112ec1122b",
+          "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+          "url": "https://openai.com/business/customer-stories/hebbia",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-20T00:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7346,
+      "importance": 0.7346,
+      "importance_score": 0.7346,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.3031,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-11-20T00:00:00Z",
+      "latest_at": "2026-11-20T00:00:00Z",
+      "primary_item": {
+        "id": "d8b5c1321aebfdcc617a5f81c78222112ec1122b",
+        "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+        "url": "https://openai.com/business/customer-stories/hebbia",
+        "summary": "",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_b9417c5606ab",
+      "title": "Pin your favorite repositories to your dashboard",
+      "url": "https://github.blog/changelog/2026-11-20-pin-your-favorite-repositories-to-your-dashboard",
+      "summary": "",
+      "primary_url": "https://github.blog/changelog/2026-11-20-pin-your-favorite-repositories-to-your-dashboard",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ea6b368f3100877f5f518c67e8659a48f06ee343",
-          "title": "使用 GitHub CLI 等待拉取请求事件 / Wait for pull request events with GitHub CLI",
-          "url": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli",
+          "id": "9e7b5ac6e5db201967f08363d6537f188ec45466",
+          "title": "Pin your favorite repositories to your dashboard",
+          "url": "https://github.blog/changelog/2026-11-20-pin-your-favorite-repositories-to-your-dashboard",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-19T00:00:13Z",
+          "published_at": "2026-11-20T14:12:05Z",
           "summary": null
         }
       ],
@@ -1054,129 +1023,271 @@
       ],
       "items": [
         {
-          "id": "ea6b368f3100877f5f518c67e8659a48f06ee343",
-          "title": "使用 GitHub CLI 等待拉取请求事件 / Wait for pull request events with GitHub CLI",
-          "url": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli",
+          "id": "9e7b5ac6e5db201967f08363d6537f188ec45466",
+          "title": "Pin your favorite repositories to your dashboard",
+          "url": "https://github.blog/changelog/2026-11-20-pin-your-favorite-repositories-to-your-dashboard",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-19T00:00:13Z",
+          "published_at": "2026-11-20T14:12:05Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8193,
-      "importance": 0.8193,
-      "importance_score": 0.8193,
+      "score": 0.731,
+      "importance": 0.731,
+      "importance_score": 0.731,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.863,
+        "recency": 0.3721,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-19T00:00:13Z",
-      "latest_at": "2026-11-19T00:00:13Z",
+      "earliest_at": "2026-11-20T14:12:05Z",
+      "latest_at": "2026-11-20T14:12:05Z",
       "primary_item": {
-        "id": "ea6b368f3100877f5f518c67e8659a48f06ee343",
-        "title": "使用 GitHub CLI 等待拉取请求事件 / Wait for pull request events with GitHub CLI",
-        "url": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli",
+        "id": "9e7b5ac6e5db201967f08363d6537f188ec45466",
+        "title": "Pin your favorite repositories to your dashboard",
+        "url": "https://github.blog/changelog/2026-11-20-pin-your-favorite-repositories-to-your-dashboard",
         "summary": "",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_bf1424b145e4",
-      "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-      "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-      "summary": "",
-      "primary_url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_2df82173bb28",
+      "title": "Agent 能不能自己积累经验、改进技能，还越用越省钱？本期精选的10篇AI 论文从让 AI 记住每次修改的得失、自动盯训练，到精简 Skill、审核高风险更新，集中探讨了“如何让智能体持续进步”。做 Agent 开发或关注 AI 研究的朋友，可以重点看看其中的实践思路。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "summary": "Agent 能不能自己积累经验、改进技能，还越用越省钱？本期精选的10篇AI 论文从让 AI 记住每次修改的得失、自动盯训练，到精简 Skill、审核高风险更新，集中探讨了“如何让智能体持续进步”。做 Agent 开发或关注 AI 研究的朋友，可以重点看看其中的实践思路。",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-11-22",
+      "source_name": "WaytoAGI",
       "sources": [
         {
-          "id": "a85d66b6ca0fa163bbf2f9fe074be61c5259e596",
-          "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-          "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T15:00:23Z",
+          "id": "f5ce69ebdbbf6cd861bdb3a5d8f19bb420ae5b47",
+          "title": "Agent 能不能自己积累经验、改进技能，还越用越省钱？本期精选的10篇AI 论文从让 AI 记住每次修改的得失、自动盯训练，到精简 Skill、审核高风险更新，集中探讨了“如何让智能体持续进步”。做 Agent 开发或关注 AI 研究的朋友，可以重点看看其中的实践思路。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": "Agent 能不能自己积累经验、改进技能，还越用越省钱？本期精选的10篇AI 论文从让 AI 记住每次修改的得失、自动盯训练，到精简 Skill、审核高风险更新，集中探讨了“如何让智能体持续进步”。做 Agent 开发或关注 AI 研究的朋友，可以重点看看其中的实践思路。"
+        },
+        {
+          "id": "e8bc3e9aa944ed421297f56e52a6e48442808a0c",
+          "title": "作者整理了一份第二届GEO大会Day 2的笔记，主要汇总了8个分享主题、2场实操和13轮答疑，覆盖国内视频矩阵、海外媒体合作、AI 产品增长与个人品牌经营。对GEO感兴趣的大家，不要错过！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": "作者整理了一份第二届GEO大会Day 2的笔记，主要汇总了8个分享主题、2场实操和13轮答疑，覆盖国内视频矩阵、海外媒体合作、AI 产品增长与个人品牌经营。对GEO感兴趣的大家，不要错过！"
+        },
+        {
+          "id": "d18657e540aa01d075122ed15f76ec44b79e7872",
+          "title": "提示词越写越长，AI 还是跑偏，问题可能出在资料、工具或验收环节。这篇把提示词、上下文、Harness 和 Loop 四层拆开讲清：说清任务、给对信息、配好工具与检查，再让整套流程自动运行。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": "提示词越写越长，AI 还是跑偏，问题可能出在资料、工具或验收环节。这篇把提示词、上下文、Harness 和 Loop 四层拆开讲清：说清任务、给对信息、配好工具与检查，再让整套流程自动运行。"
+        },
+        {
+          "id": "8caf38bccfdcc685765409de6c2bf4c5f9da66e9",
+          "title": "给每个员工配上 AI，公司就会更高效吗？产品经理用 AI 写出 300 页需求，工程师再用 AI 压成一句话，忙了一圈，真正需要对齐的信息反而丢了。这篇文章从这个困境出发，拆解了面向个人和企业的Agent为什么走向不同。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": "给每个员工配上 AI，公司就会更高效吗？产品经理用 AI 写出 300 页需求，工程师再用 AI 压成一句话，忙了一圈，真正需要对齐的信息反而丢了。这篇文章从这个困境出发，拆解了面向个人和企业的Agent为什么走向不同。"
+        },
+        {
+          "id": "d897f3f67fc0a16e57f50bc20e187d502c238048",
+          "title": "这一次，我们把黑客松搬进了乐队 Live 现场，4小时能做出怎样的AI舞台视觉？11月20—21日，WaytoAGI与 ACE-CON联合发起首届 AI×音乐视觉黑客松，剪映提供独家工具支持，近 600 人报名、38 支队伍进入线下，最终8支作品登上国家会议中心主舞台，与乐队同台共演。来看看，当代码、画面和摇滚相遇，创作者们交出了怎样的现场答卷。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": "这一次，我们把黑客松搬进了乐队 Live 现场，4小时能做出怎样的AI舞台视觉？11月20—21日，WaytoAGI与 ACE-CON联合发起首届 AI×音乐视觉黑客松，剪映提供独家工具支持，近 600 人报名、38 支队伍进入线下，最终8支作品登上国家会议中心主舞台，与乐队同台共演。来看看，当代码、画面和摇滚相遇，创作者们交出了怎样的现场答卷。"
+        }
+      ],
+      "source_count": 5,
+      "source_names": [
+        "社区更新 · 2026-11-22"
+      ],
+      "items": [
+        {
+          "id": "f5ce69ebdbbf6cd861bdb3a5d8f19bb420ae5b47",
+          "title": "Agent 能不能自己积累经验、改进技能，还越用越省钱？本期精选的10篇AI 论文从让 AI 记住每次修改的得失、自动盯训练，到精简 Skill、审核高风险更新，集中探讨了“如何让智能体持续进步”。做 Agent 开发或关注 AI 研究的朋友，可以重点看看其中的实践思路。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": "Agent 能不能自己积累经验、改进技能，还越用越省钱？本期精选的10篇AI 论文从让 AI 记住每次修改的得失、自动盯训练，到精简 Skill、审核高风险更新，集中探讨了“如何让智能体持续进步”。做 Agent 开发或关注 AI 研究的朋友，可以重点看看其中的实践思路。"
+        },
+        {
+          "id": "e8bc3e9aa944ed421297f56e52a6e48442808a0c",
+          "title": "作者整理了一份第二届GEO大会Day 2的笔记，主要汇总了8个分享主题、2场实操和13轮答疑，覆盖国内视频矩阵、海外媒体合作、AI 产品增长与个人品牌经营。对GEO感兴趣的大家，不要错过！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": "作者整理了一份第二届GEO大会Day 2的笔记，主要汇总了8个分享主题、2场实操和13轮答疑，覆盖国内视频矩阵、海外媒体合作、AI 产品增长与个人品牌经营。对GEO感兴趣的大家，不要错过！"
+        },
+        {
+          "id": "d18657e540aa01d075122ed15f76ec44b79e7872",
+          "title": "提示词越写越长，AI 还是跑偏，问题可能出在资料、工具或验收环节。这篇把提示词、上下文、Harness 和 Loop 四层拆开讲清：说清任务、给对信息、配好工具与检查，再让整套流程自动运行。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": "提示词越写越长，AI 还是跑偏，问题可能出在资料、工具或验收环节。这篇把提示词、上下文、Harness 和 Loop 四层拆开讲清：说清任务、给对信息、配好工具与检查，再让整套流程自动运行。"
+        },
+        {
+          "id": "8caf38bccfdcc685765409de6c2bf4c5f9da66e9",
+          "title": "给每个员工配上 AI，公司就会更高效吗？产品经理用 AI 写出 300 页需求，工程师再用 AI 压成一句话，忙了一圈，真正需要对齐的信息反而丢了。这篇文章从这个困境出发，拆解了面向个人和企业的Agent为什么走向不同。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": "给每个员工配上 AI，公司就会更高效吗？产品经理用 AI 写出 300 页需求，工程师再用 AI 压成一句话，忙了一圈，真正需要对齐的信息反而丢了。这篇文章从这个困境出发，拆解了面向个人和企业的Agent为什么走向不同。"
+        },
+        {
+          "id": "d897f3f67fc0a16e57f50bc20e187d502c238048",
+          "title": "这一次，我们把黑客松搬进了乐队 Live 现场，4小时能做出怎样的AI舞台视觉？11月20—21日，WaytoAGI与 ACE-CON联合发起首届 AI×音乐视觉黑客松，剪映提供独家工具支持，近 600 人报名、38 支队伍进入线下，最终8支作品登上国家会议中心主舞台，与乐队同台共演。来看看，当代码、画面和摇滚相遇，创作者们交出了怎样的现场答卷。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-11-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": "这一次，我们把黑客松搬进了乐队 Live 现场，4小时能做出怎样的AI舞台视觉？11月20—21日，WaytoAGI与 ACE-CON联合发起首届 AI×音乐视觉黑客松，剪映提供独家工具支持，近 600 人报名、38 支队伍进入线下，最终8支作品登上国家会议中心主舞台，与乐队同台共演。来看看，当代码、画面和摇滚相遇，创作者们交出了怎样的现场答卷。"
+        }
+      ],
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-23T10:40:11.580416Z",
+      "latest_at": "2026-11-23T10:40:11.580416Z",
+      "primary_item": {
+        "id": "f5ce69ebdbbf6cd861bdb3a5d8f19bb420ae5b47",
+        "title": "Agent 能不能自己积累经验、改进技能，还越用越省钱？本期精选的10篇AI 论文从让 AI 记住每次修改的得失、自动盯训练，到精简 Skill、审核高风险更新，集中探讨了“如何让智能体持续进步”。做 Agent 开发或关注 AI 研究的朋友，可以重点看看其中的实践思路。",
+        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+        "summary": "Agent 能不能自己积累经验、改进技能，还越用越省钱？本期精选的10篇AI 论文从让 AI 记住每次修改的得失、自动盯训练，到精简 Skill、审核高风险更新，集中探讨了“如何让智能体持续进步”。做 Agent 开发或关注 AI 研究的朋友，可以重点看看其中的实践思路。",
+        "source": "社区更新 · 2026-11-22",
+        "source_name": "WaytoAGI"
+      }
+    },
+    {
+      "story_id": "story_674371d2f58b",
+      "title": "Mira Murati 团队把模型“想三遍再说话”开源了：26.4B 循环 Transformer 登顶 Hugging Face，笔记本就能跑",
+      "url": "https://www.aibase.com/news/32475",
+      "summary": "",
+      "primary_url": "https://www.aibase.com/news/32475",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3bad28831d325f4df9604d9b4aef585f4012eebc",
+          "title": "Mira Murati 团队把模型“想三遍再说话”开源了：26.4B 循环 Transformer 登顶 Hugging Face，笔记本就能跑",
+          "url": "https://www.aibase.com/news/32475",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-23T10:40:11.580416Z",
           "summary": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "a85d66b6ca0fa163bbf2f9fe074be61c5259e596",
-          "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-          "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T15:00:23Z",
+          "id": "3bad28831d325f4df9604d9b4aef585f4012eebc",
+          "title": "Mira Murati 团队把模型“想三遍再说话”开源了：26.4B 循环 Transformer 登顶 Hugging Face，笔记本就能跑",
+          "url": "https://www.aibase.com/news/32475",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-23T10:40:11.580416Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8164,
-      "importance": 0.8164,
-      "importance_score": 0.8164,
-      "importance_label": "官方更新",
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7579,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-18T15:00:23Z",
-      "latest_at": "2026-11-18T15:00:23Z",
+      "earliest_at": "2026-11-23T10:40:11.580416Z",
+      "latest_at": "2026-11-23T10:40:11.580416Z",
       "primary_item": {
-        "id": "a85d66b6ca0fa163bbf2f9fe074be61c5259e596",
-        "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-        "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
+        "id": "3bad28831d325f4df9604d9b4aef585f4012eebc",
+        "title": "Mira Murati 团队把模型“想三遍再说话”开源了：26.4B 循环 Transformer 登顶 Hugging Face，笔记本就能跑",
+        "url": "https://www.aibase.com/news/32475",
         "summary": "",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_b527b6f0ddce",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "story_id": "story_f4784c304003",
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "url": "https://openai.com/index/introducing-medchembench",
       "summary": "",
-      "primary_url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "primary_url": "https://openai.com/index/introducing-medchembench",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "cae34c6760444c6d282bbd78dd29c4d26482c977",
-          "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-          "url": "https://openai.com/business/customer-stories/sumitomo-life",
+          "id": "d2f2da5dc70862cc52dbbc23e73f844115b47634",
+          "title": "Can AI help scientists identify promising drug candidates?",
+          "url": "https://openai.com/index/introducing-medchembench",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T08:00:00Z",
+          "published_at": "2026-11-20T00:00:00Z",
           "summary": null
         }
       ],
@@ -1186,150 +1297,62 @@
       ],
       "items": [
         {
-          "id": "cae34c6760444c6d282bbd78dd29c4d26482c977",
-          "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-          "url": "https://openai.com/business/customer-stories/sumitomo-life",
+          "id": "d2f2da5dc70862cc52dbbc23e73f844115b47634",
+          "title": "Can AI help scientists identify promising drug candidates?",
+          "url": "https://openai.com/index/introducing-medchembench",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T08:00:00Z",
+          "published_at": "2026-11-20T00:00:00Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8033,
-      "importance": 0.8033,
-      "importance_score": 0.8033,
+      "score": 0.7266,
+      "importance": 0.7266,
+      "importance_score": 0.7266,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.685,
+        "ai_relevance": 0.91,
+        "recency": 0.3031,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-18T08:00:00Z",
-      "latest_at": "2026-11-18T08:00:00Z",
+      "earliest_at": "2026-11-20T00:00:00Z",
+      "latest_at": "2026-11-20T00:00:00Z",
       "primary_item": {
-        "id": "cae34c6760444c6d282bbd78dd29c4d26482c977",
-        "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-        "url": "https://openai.com/business/customer-stories/sumitomo-life",
+        "id": "d2f2da5dc70862cc52dbbc23e73f844115b47634",
+        "title": "Can AI help scientists identify promising drug candidates?",
+        "url": "https://openai.com/index/introducing-medchembench",
         "summary": "",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_e72c41118f09",
-      "title": "港中深联合微软研究院提出 ConvexLLM：让声音跳过转写，直接调用大模型推理能力",
-      "url": "https://www.aibase.com/news/32409",
+      "story_id": "story_8150064cb707",
+      "title": "GitHub Desktop now supports multiple accounts per host",
+      "url": "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host",
       "summary": "",
-      "primary_url": "https://www.aibase.com/news/32409",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5b72189be3d94e1bef8952be59cabc02266b8bf3",
-          "title": "港中深联合微软研究院提出 ConvexLLM：让声音跳过转写，直接调用大模型推理能力",
-          "url": "https://www.aibase.com/news/32409",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-19T10:12:12.590449Z",
-          "summary": null
-        },
-        {
-          "id": "4a689119583646ae35a40bc4d235a672ecb663f3",
-          "title": "港中深联合微软研究院提出 ConvexLLM：让声音跳过转写，直接调用大模型推理能力",
-          "url": "https://www.aibase.com/zh/news/32409",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "5b72189be3d94e1bef8952be59cabc02266b8bf3",
-          "title": "港中深联合微软研究院提出 ConvexLLM：让声音跳过转写，直接调用大模型推理能力",
-          "url": "https://www.aibase.com/news/32409",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-19T10:12:12.590449Z",
-          "summary": null
-        },
-        {
-          "id": "4a689119583646ae35a40bc4d235a672ecb663f3",
-          "title": "港中深联合微软研究院提出 ConvexLLM：让声音跳过转写，直接调用大模型推理能力",
-          "url": "https://www.aibase.com/zh/news/32409",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7926,
-      "importance": 0.7926,
-      "importance_score": 0.7926,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-19T10:12:12.590449Z",
-      "latest_at": "2026-11-19T10:12:12.590449Z",
-      "primary_item": {
-        "id": "5b72189be3d94e1bef8952be59cabc02266b8bf3",
-        "title": "港中深联合微软研究院提出 ConvexLLM：让声音跳过转写，直接调用大模型推理能力",
-        "url": "https://www.aibase.com/news/32409",
-        "summary": "",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_f9b17ed5db16",
-      "title": "Customize GitHub Copilot for your team",
-      "url": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
-      "summary": "",
-      "primary_url": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
+      "primary_url": "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "184c570dd26af716f87b46640a95b28122ff6252",
-          "title": "Customize GitHub Copilot for your team",
-          "url": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
+          "id": "4153f14f8744315b507c166df3e939c015d28122",
+          "title": "GitHub Desktop now supports multiple accounts per host",
+          "url": "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T16:00:13Z",
+          "published_at": "2026-11-20T02:06:01Z",
           "summary": null
         }
       ],
@@ -1339,63 +1362,127 @@
       ],
       "items": [
         {
-          "id": "184c570dd26af716f87b46640a95b28122ff6252",
-          "title": "Customize GitHub Copilot for your team",
-          "url": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
+          "id": "4153f14f8744315b507c166df3e939c015d28122",
+          "title": "GitHub Desktop now supports multiple accounts per host",
+          "url": "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T16:00:13Z",
+          "published_at": "2026-11-20T02:06:01Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8104,
-      "importance": 0.8104,
-      "importance_score": 0.8104,
+      "score": 0.7202,
+      "importance": 0.7202,
+      "importance_score": 0.7202,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7689,
+        "ai_relevance": 0.87,
+        "recency": 0.3124,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-18T16:00:13Z",
-      "latest_at": "2026-11-18T16:00:13Z",
+      "earliest_at": "2026-11-20T02:06:01Z",
+      "latest_at": "2026-11-20T02:06:01Z",
       "primary_item": {
-        "id": "184c570dd26af716f87b46640a95b28122ff6252",
-        "title": "Customize GitHub Copilot for your team",
-        "url": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
+        "id": "4153f14f8744315b507c166df3e939c015d28122",
+        "title": "GitHub Desktop now supports multiple accounts per host",
+        "url": "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host",
         "summary": "",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_e683d40fba10",
-      "title": "The Silent Consensus",
-      "url": "https://openai.com/index/the-silent-consensus",
+      "story_id": "story_0bfcb9b77510",
+      "title": "“欧洲版 OpenAI”落子新加坡：Mistral AI 设亚太总部，替亚洲政府造“主权 AI”",
+      "url": "https://www.aibase.com/news/32471",
       "summary": "",
-      "primary_url": "https://openai.com/index/the-silent-consensus",
+      "primary_url": "https://www.aibase.com/news/32471",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "28725864c661645c9a36a80b6a7d44093531c2d1",
+          "title": "“欧洲版 OpenAI”落子新加坡：Mistral AI 设亚太总部，替亚洲政府造“主权 AI”",
+          "url": "https://www.aibase.com/news/32471",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "28725864c661645c9a36a80b6a7d44093531c2d1",
+          "title": "“欧洲版 OpenAI”落子新加坡：Mistral AI 设亚太总部，替亚洲政府造“主权 AI”",
+          "url": "https://www.aibase.com/news/32471",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-23T10:40:11.580416Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-23T10:40:11.580416Z",
+      "latest_at": "2026-11-23T10:40:11.580416Z",
+      "primary_item": {
+        "id": "28725864c661645c9a36a80b6a7d44093531c2d1",
+        "title": "“欧洲版 OpenAI”落子新加坡：Mistral AI 设亚太总部，替亚洲政府造“主权 AI”",
+        "url": "https://www.aibase.com/news/32471",
+        "summary": "",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_6687f7be62c3",
+      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+      "summary": "",
+      "primary_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "88fd8c75773ef8a4e73fdd0233e65ff3dc822636",
-          "title": "The Silent Consensus",
-          "url": "https://openai.com/index/the-silent-consensus",
+          "id": "6af9f99343cdb30f635a0133c2025809f18b7020",
+          "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+          "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T10:00:00Z",
+          "published_at": "2026-11-19T08:00:00Z",
           "summary": null
         }
       ],
@@ -1405,109 +1492,42 @@
       ],
       "items": [
         {
-          "id": "88fd8c75773ef8a4e73fdd0233e65ff3dc822636",
-          "title": "The Silent Consensus",
-          "url": "https://openai.com/index/the-silent-consensus",
+          "id": "6af9f99343cdb30f635a0133c2025809f18b7020",
+          "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+          "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-18T10:00:00Z",
+          "published_at": "2026-11-19T08:00:00Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7989,
-      "importance": 0.7989,
-      "importance_score": 0.7989,
+      "score": 0.7233,
+      "importance": 0.7233,
+      "importance_score": 0.7233,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.705,
+        "ai_relevance": 0.95,
+        "recency": 0.2405,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-18T10:00:00Z",
-      "latest_at": "2026-11-18T10:00:00Z",
+      "earliest_at": "2026-11-19T08:00:00Z",
+      "latest_at": "2026-11-19T08:00:00Z",
       "primary_item": {
-        "id": "88fd8c75773ef8a4e73fdd0233e65ff3dc822636",
-        "title": "The Silent Consensus",
-        "url": "https://openai.com/index/the-silent-consensus",
+        "id": "6af9f99343cdb30f635a0133c2025809f18b7020",
+        "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
         "summary": "",
         "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_af1852b4c46d",
-      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-      "url": "https://huggingface.co/blog/moe-expert-streaming",
-      "summary": "",
-      "primary_url": "https://huggingface.co/blog/moe-expert-streaming",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "758d49ba76feff704029a7be746de3cf962ce1f3",
-          "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-          "url": "https://huggingface.co/blog/moe-expert-streaming",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T00:00:00Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "758d49ba76feff704029a7be746de3cf962ce1f3",
-          "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-          "url": "https://huggingface.co/blog/moe-expert-streaming",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-18T00:00:00Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7978,
-      "importance": 0.7978,
-      "importance_score": 0.7978,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.99,
-        "recency": 0.6102,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-18T00:00:00Z",
-      "latest_at": "2026-11-18T00:00:00Z",
-      "primary_item": {
-        "id": "758d49ba76feff704029a7be746de3cf962ce1f3",
-        "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-        "url": "https://huggingface.co/blog/moe-expert-streaming",
-        "summary": "",
-        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     }
