@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-30T11:28:15.720795Z",
+  "generated_at": "2026-12-04T03:04:54.973015Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
-      "item_count": 249,
-      "duration_ms": 2650,
+      "item_count": 275,
+      "duration_ms": 2430,
       "error": null
     },
     {
       "site_id": "curated_media",
       "site_name": "Curated Media",
       "ok": true,
-      "item_count": 30,
-      "duration_ms": 11706,
+      "item_count": 33,
+      "duration_ms": 11770,
       "error": null
     },
     {
@@ -22,15 +22,15 @@
       "site_name": "AI Breakfast",
       "ok": true,
       "item_count": 9,
-      "duration_ms": 289,
+      "duration_ms": 2735,
       "error": null
     },
     {
       "site_id": "followbuilders",
       "site_name": "Follow Builders",
       "ok": true,
-      "item_count": 21,
-      "duration_ms": 145,
+      "item_count": 27,
+      "duration_ms": 31,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 337,
+      "duration_ms": 332,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 277,
+      "duration_ms": 457,
       "error": null
     },
     {
@@ -54,31 +54,31 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 1084,
-      "error": "526 Server Error: <none> for url: https://iris.findtruman.io/web/info_flow"
+      "duration_ms": 181921,
+      "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
     },
     {
       "site_id": "bestblogs",
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 688,
+      "duration_ms": 793,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 3039,
-      "duration_ms": 1335,
+      "item_count": 3043,
+      "duration_ms": 1496,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 69,
-      "duration_ms": 478,
+      "item_count": 72,
+      "duration_ms": 1323,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "Hacker News",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 6056,
+      "duration_ms": 6529,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "site_name": "AI HubToday",
       "ok": true,
       "item_count": 43,
-      "duration_ms": 361,
+      "duration_ms": 305,
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1190,
+      "duration_ms": 1375,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "site_name": "AI HOT",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 4278,
+      "duration_ms": 4934,
       "error": "410 Client Error: Gone for url: https://aihot.news/api/public/items?mode=selected&take=100"
     },
     {
@@ -118,15 +118,15 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 126,
-      "duration_ms": 1166,
+      "duration_ms": 1325,
       "error": null
     },
     {
       "site_id": "waytoagi",
       "site_name": "WaytoAGI",
       "ok": true,
-      "item_count": 7,
-      "duration_ms": 8188,
+      "item_count": 4,
+      "duration_ms": 7452,
       "error": null
     }
   ],
@@ -137,9 +137,9 @@
   ],
   "zero_item_sites": [],
   "empty_advanced_sources": [],
-  "fetched_raw_items": 4764,
-  "items_before_topic_filter": 4089,
-  "items_in_24h": 370,
+  "fetched_raw_items": 4803,
+  "items_before_topic_filter": 4191,
+  "items_in_24h": 447,
   "rss_opml": {
     "enabled": false,
     "path": null,
@@ -174,7 +174,7 @@
     "effective_result_cap": 20,
     "estimated_max_cost_usd_per_run": 0.1,
     "run_utc_hour": 0,
-    "generated_date_utc": "2026-11-30",
+    "generated_date_utc": "2026-12-04",
     "disabled_reason": "no_bearer_token"
   },
   "socialdata": {
@@ -199,7 +199,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": "2026-07-08T22:05:16.785958Z",
     "last_success_at": "2026-07-08T22:05:16.785958Z",
-    "generated_date_utc": "2026-11-30",
+    "generated_date_utc": "2026-12-04",
     "disabled_reason": "no_api_key"
   },
   "tikhub": {
@@ -224,7 +224,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": "2026-07-08T20:43:04.031165Z",
     "last_success_at": "2026-07-08T20:43:04.031165Z",
-    "generated_date_utc": "2026-11-30",
+    "generated_date_utc": "2026-12-04",
     "disabled_reason": "no_api_key"
   }
 }

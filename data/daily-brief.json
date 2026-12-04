@@ -1,806 +1,600 @@
 {
-  "generated_at": "2026-11-30T11:28:15.720795Z",
+  "generated_at": "2026-12-04T03:04:54.973015Z",
   "window_hours": 168,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_3032eb2f1af8",
-      "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "story_id": "story_91992ed9f82d",
+      "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
+      "url": "https://developers.openai.com/codex/changelog",
       "summary": "",
-      "primary_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "source": "Hugging Face Blog",
+      "primary_url": "https://developers.openai.com/codex/changelog",
+      "source": "OpenAI Codex Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-          "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "source": "Hugging Face Blog",
+          "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
+          "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-30T11:16:32Z",
+          "published_at": "2026-12-04T00:00:00Z",
           "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
+        },
         {
-          "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-          "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "source": "Hugging Face Blog",
+          "id": "94222985b4df79f6670c4f50d65bbca60c5d9921",
+          "title": "Codex CLI 0.173.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-30T11:16:32Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8595,
-      "importance": 0.8595,
-      "importance_score": 0.8595,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.9972,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T11:16:32Z",
-      "latest_at": "2026-11-30T11:16:32Z",
-      "primary_item": {
-        "id": "809050b9ec0e7557d0dba9fa81a795e071438a77",
-        "title": "仙境中的边缘人工智能 / Edge AI in wonderland",
-        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-        "summary": "",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_6fc48619a585",
-      "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-      "url": "https://www.aibase.com/news/32606",
-      "summary": "",
-      "primary_url": "https://www.aibase.com/news/32606",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e2aaf0dbc6d40a58093c8e05d3c42fd8f03dae11",
-          "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-          "url": "https://www.aibase.com/news/32606",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
+          "published_at": "2026-12-02T00:00:00Z",
           "summary": null
         },
         {
-          "id": "e4f72b8f80589c41a5ff8470b253eb1ffbbd01bd",
-          "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-          "url": "https://www.aibase.com/zh/news/32606",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "e2aaf0dbc6d40a58093c8e05d3c42fd8f03dae11",
-          "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-          "url": "https://www.aibase.com/news/32606",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        },
-        {
-          "id": "e4f72b8f80589c41a5ff8470b253eb1ffbbd01bd",
-          "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-          "url": "https://www.aibase.com/zh/news/32606",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7926,
-      "importance": 0.7926,
-      "importance_score": 0.7926,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:15.720795Z",
-      "primary_item": {
-        "id": "e2aaf0dbc6d40a58093c8e05d3c42fd8f03dae11",
-        "title": "DeepSeek 周调用破 100 万亿 Token 创纪录：中国大模型连续 31 周登顶 OpenRouter",
-        "url": "https://www.aibase.com/news/32606",
-        "summary": "",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_5cfc0520c4ad",
-      "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-      "url": "https://www.aibase.com/news/32604",
-      "summary": "",
-      "primary_url": "https://www.aibase.com/news/32604",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "8695372b2c8c5d76e839d90db1b697ac862273e5",
-          "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-          "url": "https://www.aibase.com/news/32604",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        },
-        {
-          "id": "14faf11a3c70b1ab1d657b5529b52ee71a7e7010",
-          "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-          "url": "https://www.aibase.com/zh/news/32604",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "8695372b2c8c5d76e839d90db1b697ac862273e5",
-          "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-          "url": "https://www.aibase.com/news/32604",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        },
-        {
-          "id": "14faf11a3c70b1ab1d657b5529b52ee71a7e7010",
-          "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-          "url": "https://www.aibase.com/zh/news/32604",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7926,
-      "importance": 0.7926,
-      "importance_score": 0.7926,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:15.720795Z",
-      "primary_item": {
-        "id": "8695372b2c8c5d76e839d90db1b697ac862273e5",
-        "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-        "url": "https://www.aibase.com/news/32604",
-        "summary": "",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_bb2fcaeeb8d4",
-      "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-      "url": "https://www.aibase.com/news/32603",
-      "summary": "",
-      "primary_url": "https://www.aibase.com/news/32603",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d394dd0bebb501f5e7edaffb64d84742e473cb18",
-          "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-          "url": "https://www.aibase.com/news/32603",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        },
-        {
-          "id": "7aadc0acdc0eafbf8510be7ef1a09cbfdce1436e",
-          "title": "千问发布 Qwen-Audio-3.1-Live：语音助手首次实现「边听边说边办事」",
-          "url": "https://www.aibase.com/zh/news/32603",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "d394dd0bebb501f5e7edaffb64d84742e473cb18",
-          "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-          "url": "https://www.aibase.com/news/32603",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        },
-        {
-          "id": "7aadc0acdc0eafbf8510be7ef1a09cbfdce1436e",
-          "title": "千问发布 Qwen-Audio-3.1-Live：语音助手首次实现「边听边说边办事」",
-          "url": "https://www.aibase.com/zh/news/32603",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7926,
-      "importance": 0.7926,
-      "importance_score": 0.7926,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:15.720795Z",
-      "primary_item": {
-        "id": "d394dd0bebb501f5e7edaffb64d84742e473cb18",
-        "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-        "url": "https://www.aibase.com/news/32603",
-        "summary": "",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_2d7f8b4f8454",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "summary": "",
-      "primary_url": "https://huggingface.co/blog/video-trainium3",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "9d7924faf99fbf7a37bd41a70b6f3666051890bc",
-          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-          "url": "https://huggingface.co/blog/video-trainium3",
-          "source": "Hugging Face Blog",
+          "id": "f681b7d7cd76646c4a38aa314a3af9366d9e249e",
+          "title": "Retiring GPT-5.6 Sol and Terra in Codex",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-27T00:00:00Z",
+          "published_at": "2026-12-02T00:00:00Z",
           "summary": null
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "Hugging Face Blog"
+        "OpenAI Codex Changelog"
       ],
       "items": [
         {
-          "id": "9d7924faf99fbf7a37bd41a70b6f3666051890bc",
-          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-          "url": "https://huggingface.co/blog/video-trainium3",
-          "source": "Hugging Face Blog",
+          "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
+          "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-27T00:00:00Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7339,
-      "importance": 0.7339,
-      "importance_score": 0.7339,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.2996,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-11-27T00:00:00Z",
-      "latest_at": "2026-11-27T00:00:00Z",
-      "primary_item": {
-        "id": "9d7924faf99fbf7a37bd41a70b6f3666051890bc",
-        "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-        "url": "https://huggingface.co/blog/video-trainium3",
-        "summary": "",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_f9790dde713e",
-      "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-      "url": "https://www.aibase.com/news/32608",
-      "summary": "",
-      "primary_url": "https://www.aibase.com/news/32608",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "3e5bf3b2e3161279a73eea82b9f03dab0e426729",
-          "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-          "url": "https://www.aibase.com/news/32608",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
+          "published_at": "2026-12-04T00:00:00Z",
           "summary": null
         },
         {
-          "id": "48fc50c6303c90175f215cff66afa2590ecb0791",
-          "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-          "url": "https://www.aibase.com/zh/news/32608",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "3e5bf3b2e3161279a73eea82b9f03dab0e426729",
-          "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-          "url": "https://www.aibase.com/news/32608",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        },
-        {
-          "id": "48fc50c6303c90175f215cff66afa2590ecb0791",
-          "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-          "url": "https://www.aibase.com/zh/news/32608",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7926,
-      "importance": 0.7926,
-      "importance_score": 0.7926,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:15.720795Z",
-      "primary_item": {
-        "id": "3e5bf3b2e3161279a73eea82b9f03dab0e426729",
-        "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-        "url": "https://www.aibase.com/news/32608",
-        "summary": "",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_379b17aed00f",
-      "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-      "url": "https://www.aibase.com/news/32612",
-      "summary": "",
-      "primary_url": "https://www.aibase.com/news/32612",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
-          "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "url": "https://www.aibase.com/news/32612",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        },
-        {
-          "id": "4d4987e6747086dee5727cc06939b2f264fc2300",
-          "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "url": "https://www.aibase.com/zh/news/32612",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
-          "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "url": "https://www.aibase.com/news/32612",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        },
-        {
-          "id": "4d4987e6747086dee5727cc06939b2f264fc2300",
-          "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-          "url": "https://www.aibase.com/zh/news/32612",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7926,
-      "importance": 0.7926,
-      "importance_score": 0.7926,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:15.720795Z",
-      "primary_item": {
-        "id": "76dac2865a743b7aaa7eeba730ae3ea98f38d3c3",
-        "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-        "url": "https://www.aibase.com/news/32612",
-        "summary": "",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_02a088434703",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "summary": "",
-      "primary_url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "9d5076e88f56f7181159d0147f16fb146f439e61",
-          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-          "source": "Hugging Face Blog",
+          "id": "94222985b4df79f6670c4f50d65bbca60c5d9921",
+          "title": "Codex CLI 0.173.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-26T11:37:17Z",
+          "published_at": "2026-12-02T00:00:00Z",
           "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
+        },
         {
-          "id": "9d5076e88f56f7181159d0147f16fb146f439e61",
-          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-          "source": "Hugging Face Blog",
+          "id": "f681b7d7cd76646c4a38aa314a3af9366d9e249e",
+          "title": "Retiring GPT-5.6 Sol and Terra in Codex",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-26T11:37:17Z",
+          "published_at": "2026-12-02T00:00:00Z",
           "summary": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7311,
-      "importance": 0.7311,
-      "importance_score": 0.7311,
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.9082,
+      "importance": 0.9082,
+      "importance_score": 0.9082,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.2505,
+        "recency": 0.9565,
+        "story_heat": 0.5
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T00:00:00Z",
+      "latest_at": "2026-12-04T00:00:00Z",
+      "primary_item": {
+        "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
+        "title": "法典 CLI 0.174.0 / Codex CLI 0.174.0",
+        "url": "https://developers.openai.com/codex/changelog",
+        "summary": "",
+        "source": "OpenAI Codex Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_dbb2285f26a4",
+      "title": "欢迎Qwen 4：尖端智能设备 / Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "summary": "",
+      "primary_url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "be2b14f9a25a9b5f406876d74223606b8b8adb55",
+          "title": "欢迎Qwen 4：尖端智能设备 / Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T00:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "be2b14f9a25a9b5f406876d74223606b8b8adb55",
+          "title": "欢迎Qwen 4：尖端智能设备 / Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T00:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8522,
+      "importance": 0.8522,
+      "importance_score": 0.8522,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9565,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-11-26T11:37:17Z",
-      "latest_at": "2026-11-26T11:37:17Z",
+      "earliest_at": "2026-12-04T00:00:00Z",
+      "latest_at": "2026-12-04T00:00:00Z",
       "primary_item": {
-        "id": "9d5076e88f56f7181159d0147f16fb146f439e61",
-        "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-        "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+        "id": "be2b14f9a25a9b5f406876d74223606b8b8adb55",
+        "title": "欢迎Qwen 4：尖端智能设备 / Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "url": "https://huggingface.co/blog/qwen4",
         "summary": "",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_2df82173bb28",
-      "title": "智能体一上真实业务就掉链子，该换模型、改框架，还是先动上下文？这周 10 篇论文都在回答这个：NVIDIA 让模型自己决定压缩什么，预算越紧收益越大；MIT CSAIL 把长任务拆成模型眼熟的局部输入；微软用 7660 条轨迹算清了编码智能体多写的代码里，有多少是真没必要。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "summary": "智能体一上真实业务就掉链子，该换模型、改框架，还是先动上下文？这周 10 篇论文都在回答这个：NVIDIA 让模型自己决定压缩什么，预算越紧收益越大；MIT CSAIL 把长任务拆成模型眼熟的局部输入；微软用 7660 条轨迹算清了编码智能体多写的代码里，有多少是真没必要。",
-      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-11-29",
-      "source_name": "WaytoAGI",
+      "story_id": "story_98f0ee3b52a6",
+      "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "summary": "",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ed6a340f6b99b8ddcbe9e773503cd16024bd8736",
-          "title": "智能体一上真实业务就掉链子，该换模型、改框架，还是先动上下文？这周 10 篇论文都在回答这个：NVIDIA 让模型自己决定压缩什么，预算越紧收益越大；MIT CSAIL 把长任务拆成模型眼熟的局部输入；微软用 7660 条轨迹算清了编码智能体多写的代码里，有多少是真没必要。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": "智能体一上真实业务就掉链子，该换模型、改框架，还是先动上下文？这周 10 篇论文都在回答这个：NVIDIA 让模型自己决定压缩什么，预算越紧收益越大；MIT CSAIL 把长任务拆成模型眼熟的局部输入；微软用 7660 条轨迹算清了编码智能体多写的代码里，有多少是真没必要。"
-        },
-        {
-          "id": "de3489e7e7d5e586ff715b4ae1ad6e21739cd6cd",
-          "title": "智能体团队常见的毛病就是：同样的错误每周重演，在对话里修好了，一结束又犯。这篇文章给了三层改法，适合在跑多智能体、结果却越跑越飘的人仔细研究下。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": "智能体团队常见的毛病就是：同样的错误每周重演，在对话里修好了，一结束又犯。这篇文章给了三层改法，适合在跑多智能体、结果却越跑越飘的人仔细研究下。"
-        },
-        {
-          "id": "38a9db793a80f79d749f34b945e024674f7740f3",
-          "title": "智能体都能写代码、做分析、写摘要了，批判性思维还剩多少必要？",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": "智能体都能写代码、做分析、写摘要了，批判性思维还剩多少必要？"
-        },
-        {
-          "id": "da447bf6ea847e4db19c127f62e4c3a2a42091d2",
-          "title": "每家公司都有这么一个人：只要 AI 相关的事出现，大家都会去找他。他们很少是办公楼里技术最强的人，但他们是愿意花时间研究并用 AI 解决问题的人。作者读了关于企业实际如何使用 AI 的最新研究，实测了那些工具，并整理出了这个版本——如果朋友想成为公司离不开的那个人，可以把这份东西交给他。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": "每家公司都有这么一个人：只要 AI 相关的事出现，大家都会去找他。他们很少是办公楼里技术最强的人，但他们是愿意花时间研究并用 AI 解决问题的人。作者读了关于企业实际如何使用 AI 的最新研究，实测了那些工具，并整理出了这个版本——如果朋友想成为公司离不开的那个人，可以把这份东西交给他。"
-        },
-        {
-          "id": "6c846e5ca5f9c5a46c16354214c70b880e6e09c0",
-          "title": "让 AI 帮你打 Kaggle，跑了几十个实验，分数反而掉了，电脑里堆着一堆 final_v7，说不清哪版能用？这本 保姆级手册帮你梳理了一个清晰的路径。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": "让 AI 帮你打 Kaggle，跑了几十个实验，分数反而掉了，电脑里堆着一堆 final_v7，说不清哪版能用？这本 保姆级手册帮你梳理了一个清晰的路径。"
+          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
+          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T01:29:34Z",
+          "summary": null
         }
       ],
-      "source_count": 5,
+      "source_count": 1,
       "source_names": [
-        "社区更新 · 2026-11-29"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "ed6a340f6b99b8ddcbe9e773503cd16024bd8736",
-          "title": "智能体一上真实业务就掉链子，该换模型、改框架，还是先动上下文？这周 10 篇论文都在回答这个：NVIDIA 让模型自己决定压缩什么，预算越紧收益越大；MIT CSAIL 把长任务拆成模型眼熟的局部输入；微软用 7660 条轨迹算清了编码智能体多写的代码里，有多少是真没必要。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": "智能体一上真实业务就掉链子，该换模型、改框架，还是先动上下文？这周 10 篇论文都在回答这个：NVIDIA 让模型自己决定压缩什么，预算越紧收益越大；MIT CSAIL 把长任务拆成模型眼熟的局部输入；微软用 7660 条轨迹算清了编码智能体多写的代码里，有多少是真没必要。"
-        },
-        {
-          "id": "de3489e7e7d5e586ff715b4ae1ad6e21739cd6cd",
-          "title": "智能体团队常见的毛病就是：同样的错误每周重演，在对话里修好了，一结束又犯。这篇文章给了三层改法，适合在跑多智能体、结果却越跑越飘的人仔细研究下。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": "智能体团队常见的毛病就是：同样的错误每周重演，在对话里修好了，一结束又犯。这篇文章给了三层改法，适合在跑多智能体、结果却越跑越飘的人仔细研究下。"
-        },
-        {
-          "id": "38a9db793a80f79d749f34b945e024674f7740f3",
-          "title": "智能体都能写代码、做分析、写摘要了，批判性思维还剩多少必要？",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": "智能体都能写代码、做分析、写摘要了，批判性思维还剩多少必要？"
-        },
-        {
-          "id": "da447bf6ea847e4db19c127f62e4c3a2a42091d2",
-          "title": "每家公司都有这么一个人：只要 AI 相关的事出现，大家都会去找他。他们很少是办公楼里技术最强的人，但他们是愿意花时间研究并用 AI 解决问题的人。作者读了关于企业实际如何使用 AI 的最新研究，实测了那些工具，并整理出了这个版本——如果朋友想成为公司离不开的那个人，可以把这份东西交给他。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": "每家公司都有这么一个人：只要 AI 相关的事出现，大家都会去找他。他们很少是办公楼里技术最强的人，但他们是愿意花时间研究并用 AI 解决问题的人。作者读了关于企业实际如何使用 AI 的最新研究，实测了那些工具，并整理出了这个版本——如果朋友想成为公司离不开的那个人，可以把这份东西交给他。"
-        },
-        {
-          "id": "6c846e5ca5f9c5a46c16354214c70b880e6e09c0",
-          "title": "让 AI 帮你打 Kaggle，跑了几十个实验，分数反而掉了，电脑里堆着一堆 final_v7，说不清哪版能用？这本 保姆级手册帮你梳理了一个清晰的路径。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-11-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": "让 AI 帮你打 Kaggle，跑了几十个实验，分数反而掉了，电脑里堆着一堆 final_v7，说不清哪版能用？这本 保姆级手册帮你梳理了一个清晰的路径。"
+          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
+          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T01:29:34Z",
+          "summary": null
         }
       ],
-      "item_count": 5,
-      "duplicate_count": 5,
-      "score": 0.6692,
-      "importance": 0.6692,
-      "importance_score": 0.6692,
-      "importance_label": "多源热议",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8479,
+      "importance": 0.8479,
+      "importance_score": 0.8479,
+      "importance_label": "官方更新",
       "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 1.0
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9773,
+        "story_heat": 0.0
       },
-      "category": "multi_source",
+      "category": "official",
       "reasons": [
-        "multi_source"
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:15.720795Z",
+      "earliest_at": "2026-12-04T01:29:34Z",
+      "latest_at": "2026-12-04T01:29:34Z",
       "primary_item": {
-        "id": "ed6a340f6b99b8ddcbe9e773503cd16024bd8736",
-        "title": "智能体一上真实业务就掉链子，该换模型、改框架，还是先动上下文？这周 10 篇论文都在回答这个：NVIDIA 让模型自己决定压缩什么，预算越紧收益越大；MIT CSAIL 把长任务拆成模型眼熟的局部输入；微软用 7660 条轨迹算清了编码智能体多写的代码里，有多少是真没必要。",
-        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "summary": "智能体一上真实业务就掉链子，该换模型、改框架，还是先动上下文？这周 10 篇论文都在回答这个：NVIDIA 让模型自己决定压缩什么，预算越紧收益越大；MIT CSAIL 把长任务拆成模型眼熟的局部输入；微软用 7660 条轨迹算清了编码智能体多写的代码里，有多少是真没必要。",
-        "source": "社区更新 · 2026-11-29",
-        "source_name": "WaytoAGI"
+        "id": "9af14a0315a96e3fbb52b04fc003156282015115",
+        "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+        "summary": "",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_83ecdcc7246a",
-      "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-      "url": "https://www.aibase.com/news/32611",
+      "story_id": "story_36c7f1e7a273",
+      "title": "在 Gemini API 中引入对话中指令 / Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
       "summary": "",
-      "primary_url": "https://www.aibase.com/news/32611",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "7f8717a9ba17d253c61181e4d37daddd54afc862",
+          "title": "在 Gemini API 中引入对话中指令 / Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T18:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "7f8717a9ba17d253c61181e4d37daddd54afc862",
+          "title": "在 Gemini API 中引入对话中指令 / Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T18:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8299,
+      "importance": 0.8299,
+      "importance_score": 0.8299,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8771,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T18:00:00Z",
+      "latest_at": "2026-12-03T18:00:00Z",
+      "primary_item": {
+        "id": "7f8717a9ba17d253c61181e4d37daddd54afc862",
+        "title": "在 Gemini API 中引入对话中指令 / Introducing mid-conversation instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_cf4c73d79350",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "",
+      "primary_url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ae698e0f6429fa7c57e30fdd1d2dd8b48762d486",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T14:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "ae698e0f6429fa7c57e30fdd1d2dd8b48762d486",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T14:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.821,
+      "importance": 0.821,
+      "importance_score": 0.821,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8279,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T14:00:00Z",
+      "latest_at": "2026-12-03T14:00:00Z",
+      "primary_item": {
+        "id": "ae698e0f6429fa7c57e30fdd1d2dd8b48762d486",
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "summary": "",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_9c6b57554732",
+      "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "summary": "",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "07990037535a8ae42217b4bfed892149948ab422",
+          "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T23:47:58Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "07990037535a8ae42217b4bfed892149948ab422",
+          "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T23:47:58Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8437,
+      "importance": 0.8437,
+      "importance_score": 0.8437,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9537,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T23:47:58Z",
+      "latest_at": "2026-12-03T23:47:58Z",
+      "primary_item": {
+        "id": "07990037535a8ae42217b4bfed892149948ab422",
+        "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+        "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+        "summary": "",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_c794660dc50f",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "summary": "",
+      "primary_url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d59e03c8b24fc5f3eb3b999218d5ca14024b7169",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T15:55:32Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "d59e03c8b24fc5f3eb3b999218d5ca14024b7169",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T15:55:32Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8392,
+      "importance": 0.8392,
+      "importance_score": 0.8392,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.8512,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T15:55:32Z",
+      "latest_at": "2026-12-03T15:55:32Z",
+      "primary_item": {
+        "id": "d59e03c8b24fc5f3eb3b999218d5ca14024b7169",
+        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "summary": "",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_62820b412c11",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "summary": "",
+      "primary_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "7913adff492c6c513ea21bedf522e65efb40199e",
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T14:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "7913adff492c6c513ea21bedf522e65efb40199e",
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T14:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.829,
+      "importance": 0.829,
+      "importance_score": 0.829,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8279,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T14:00:00Z",
+      "latest_at": "2026-12-03T14:00:00Z",
+      "primary_item": {
+        "id": "7913adff492c6c513ea21bedf522e65efb40199e",
+        "title": "3 Gemini holiday trends — and prompts to try",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_bb7b5306d8b6",
+      "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+      "url": "https://www.aibase.com/news/32706",
+      "summary": "",
+      "primary_url": "https://www.aibase.com/news/32706",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "bf5bc9a5f09f70c55af473d3a075daa738057070",
-          "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-          "url": "https://www.aibase.com/news/32611",
+          "id": "e719613354ddac87bca6cd98b7284460a4d0e5f3",
+          "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "url": "https://www.aibase.com/news/32706",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
+          "published_at": "2026-12-04T03:04:54.973015Z",
           "summary": null
         },
         {
-          "id": "2834c63a11c38b801f913cb47bfec26e9263fe45",
-          "title": "火山引擎发布 Seed Audio1.5：首次支持视频参考，单次生成 6 分钟、30 语种一键翻配",
-          "url": "https://www.aibase.com/zh/news/32611",
+          "id": "8e1e09019e0a796aa58c405b5f5202ecf1910bf6",
+          "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围，屡犯者或将失去推荐资格",
+          "url": "https://www.aibase.com/zh/news/32706",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -815,19 +609,19 @@
       ],
       "items": [
         {
-          "id": "bf5bc9a5f09f70c55af473d3a075daa738057070",
-          "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-          "url": "https://www.aibase.com/news/32611",
+          "id": "e719613354ddac87bca6cd98b7284460a4d0e5f3",
+          "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+          "url": "https://www.aibase.com/news/32706",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
+          "published_at": "2026-12-04T03:04:54.973015Z",
           "summary": null
         },
         {
-          "id": "2834c63a11c38b801f913cb47bfec26e9263fe45",
-          "title": "火山引擎发布 Seed Audio1.5：首次支持视频参考，单次生成 6 分钟、30 语种一键翻配",
-          "url": "https://www.aibase.com/zh/news/32611",
+          "id": "8e1e09019e0a796aa58c405b5f5202ecf1910bf6",
+          "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围，屡犯者或将失去推荐资格",
+          "url": "https://www.aibase.com/zh/news/32706",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -854,34 +648,385 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:15.720795Z",
+      "earliest_at": "2026-12-04T03:04:54.973015Z",
+      "latest_at": "2026-12-04T03:04:54.973015Z",
       "primary_item": {
-        "id": "bf5bc9a5f09f70c55af473d3a075daa738057070",
-        "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-        "url": "https://www.aibase.com/news/32611",
+        "id": "e719613354ddac87bca6cd98b7284460a4d0e5f3",
+        "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+        "url": "https://www.aibase.com/news/32706",
         "summary": "",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_c01600d41603",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
+      "story_id": "story_ec02305e0a9f",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
       "summary": "",
-      "primary_url": "https://huggingface.co/blog/training-swarms",
+      "primary_url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "833f493edcff3ed67af214386e32b1803d59de93",
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T12:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "833f493edcff3ed67af214386e32b1803d59de93",
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T12:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8168,
+      "importance": 0.8168,
+      "importance_score": 0.8168,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8043,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T12:00:00Z",
+      "latest_at": "2026-12-03T12:00:00Z",
+      "primary_item": {
+        "id": "833f493edcff3ed67af214386e32b1803d59de93",
+        "title": "How we measure alignment",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "summary": "",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_bd52e3e93e1c",
+      "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+      "summary": "",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
+          "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+          "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T00:30:02Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
+          "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+          "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T00:30:02Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8374,
+      "importance": 0.8374,
+      "importance_score": 0.8374,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9634,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T00:30:02Z",
+      "latest_at": "2026-12-04T00:30:02Z",
+      "primary_item": {
+        "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
+        "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+        "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+        "summary": "",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_0bc637d93d75",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "summary": "",
+      "primary_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T18:30:34Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T18:30:34Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7765,
+      "importance": 0.7765,
+      "importance_score": 0.7765,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.6248,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T18:30:34Z",
+      "latest_at": "2026-12-02T18:30:34Z",
+      "primary_item": {
+        "id": "c38891a01258a02d3ee940fa122a2a57d5cc6e25",
+        "title": "How do you build securely when AI is writing more of the code?",
+        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+        "summary": "",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_4a9efa2e2b38",
+      "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+      "url": "https://www.aibase.com/news/32705",
+      "summary": "",
+      "primary_url": "https://www.aibase.com/news/32705",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+          "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "url": "https://www.aibase.com/news/32705",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-04T03:04:54.973015Z",
+          "summary": null
+        },
+        {
+          "id": "a9e0847bdfdd733a1e9569be4f11606538ca24db",
+          "title": "Meta 拟围绕 Muse AI 重启智能手机及智能手表硬件布局",
+          "url": "https://www.aibase.com/zh/news/32705",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null,
+          "summary": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+          "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "url": "https://www.aibase.com/news/32705",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-04T03:04:54.973015Z",
+          "summary": null
+        },
+        {
+          "id": "a9e0847bdfdd733a1e9569be4f11606538ca24db",
+          "title": "Meta 拟围绕 Muse AI 重启智能手机及智能手表硬件布局",
+          "url": "https://www.aibase.com/zh/news/32705",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null,
+          "summary": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T03:04:54.973015Z",
+      "latest_at": "2026-12-04T03:04:54.973015Z",
+      "primary_item": {
+        "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+        "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+        "url": "https://www.aibase.com/news/32705",
+        "summary": "",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_42823a19708e",
+      "title": "我们于 2026 年 11 月公布的最新 AI 新闻 / The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "summary": "",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c98e05e380f6a5e2c0eb0a60f49a26dd9e38de1c",
+          "title": "我们于 2026 年 11 月公布的最新 AI 新闻 / The latest AI news we announced in November 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T17:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "c98e05e380f6a5e2c0eb0a60f49a26dd9e38de1c",
+          "title": "我们于 2026 年 11 月公布的最新 AI 新闻 / The latest AI news we announced in November 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T17:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8196,
+      "importance": 0.8196,
+      "importance_score": 0.8196,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8645,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T17:00:00Z",
+      "latest_at": "2026-12-03T17:00:00Z",
+      "primary_item": {
+        "id": "c98e05e380f6a5e2c0eb0a60f49a26dd9e38de1c",
+        "title": "我们于 2026 年 11 月公布的最新 AI 新闻 / The latest AI news we announced in November 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_89c5d2b005a4",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "summary": "",
+      "primary_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "fdca9fe1ee8b7ae7060ed1afe965079fdd90b9ad",
-          "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-          "url": "https://huggingface.co/blog/training-swarms",
+          "id": "02ab0b181f1c60340b9c1f4f0887f37e410fac0d",
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-26T00:00:00Z",
+          "published_at": "2026-12-03T05:01:31Z",
           "summary": null
         }
       ],
@@ -891,92 +1036,225 @@
       ],
       "items": [
         {
-          "id": "fdca9fe1ee8b7ae7060ed1afe965079fdd90b9ad",
-          "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-          "url": "https://huggingface.co/blog/training-swarms",
+          "id": "02ab0b181f1c60340b9c1f4f0887f37e410fac0d",
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-26T00:00:00Z",
+          "published_at": "2026-12-03T05:01:31Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7241,
-      "importance": 0.7241,
-      "importance_score": 0.7241,
+      "score": 0.8169,
+      "importance": 0.8169,
+      "importance_score": 0.8169,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.2118,
+        "recency": 0.7272,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-11-26T00:00:00Z",
-      "latest_at": "2026-11-26T00:00:00Z",
+      "earliest_at": "2026-12-03T05:01:31Z",
+      "latest_at": "2026-12-03T05:01:31Z",
       "primary_item": {
-        "id": "fdca9fe1ee8b7ae7060ed1afe965079fdd90b9ad",
-        "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-        "url": "https://huggingface.co/blog/training-swarms",
+        "id": "02ab0b181f1c60340b9c1f4f0887f37e410fac0d",
+        "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
         "summary": "",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_d3aa48daa62d",
-      "title": "基于 Nemotron 3.5 Parse 构建：开放数据、微调和更快的推理 / Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "story_id": "story_66a22631f353",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
       "summary": "",
-      "primary_url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "Hugging Face Blog",
+      "primary_url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "789c7db56b555c589971fa4bcd2372445039ddeb",
-          "title": "基于 Nemotron 3.5 Parse 构建：开放数据、微调和更快的推理 / Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-          "source": "Hugging Face Blog",
+          "id": "91353afd56eb87f63fb2400ecba540c32da094bf",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-26T05:05:36Z",
+          "published_at": "2026-12-03T08:00:00Z",
           "summary": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "OpenAI News"
       ],
       "items": [
         {
-          "id": "789c7db56b555c589971fa4bcd2372445039ddeb",
-          "title": "基于 Nemotron 3.5 Parse 构建：开放数据、微调和更快的推理 / Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-          "source": "Hugging Face Blog",
+          "id": "91353afd56eb87f63fb2400ecba540c32da094bf",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-26T05:05:36Z",
+          "published_at": "2026-12-03T08:00:00Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.721,
-      "importance": 0.721,
-      "importance_score": 0.721,
+      "score": 0.8086,
+      "importance": 0.8086,
+      "importance_score": 0.8086,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.228,
+        "ai_relevance": 0.91,
+        "recency": 0.7592,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T08:00:00Z",
+      "latest_at": "2026-12-03T08:00:00Z",
+      "primary_item": {
+        "id": "91353afd56eb87f63fb2400ecba540c32da094bf",
+        "title": "Pillsbury is rethinking access to its collective legal knowledge",
+        "url": "https://openai.com/business/customer-stories/pillsbury",
+        "summary": "",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_2f4e54ac26fb",
+      "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+      "summary": "",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "26ba566880638d7c8e08bce305f498714ef97843",
+          "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T20:05:47Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "26ba566880638d7c8e08bce305f498714ef97843",
+          "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T20:05:47Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8347,
+      "importance": 0.8347,
+      "importance_score": 0.8347,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.904,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T20:05:47Z",
+      "latest_at": "2026-12-03T20:05:47Z",
+      "primary_item": {
+        "id": "26ba566880638d7c8e08bce305f498714ef97843",
+        "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+        "summary": "",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_6c1f442dff00",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "summary": "",
+      "primary_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "b41523ff017d3358b7f106cd96503c1cadbd7ac3",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T16:58:29Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "b41523ff017d3358b7f106cd96503c1cadbd7ac3",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T16:58:29Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7418,
+      "importance": 0.7418,
+      "importance_score": 0.7418,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.4321,
         "story_heat": 0.0
       },
       "category": "official",
@@ -984,171 +1262,41 @@
         "official_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-26T05:05:36Z",
-      "latest_at": "2026-11-26T05:05:36Z",
+      "earliest_at": "2026-12-01T16:58:29Z",
+      "latest_at": "2026-12-01T16:58:29Z",
       "primary_item": {
-        "id": "789c7db56b555c589971fa4bcd2372445039ddeb",
-        "title": "基于 Nemotron 3.5 Parse 构建：开放数据、微调和更快的推理 / Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-        "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+        "id": "b41523ff017d3358b7f106cd96503c1cadbd7ac3",
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
         "summary": "",
-        "source": "Hugging Face Blog",
+        "source": "Google DeepMind",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_4b8a6ad7f046",
-      "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
-      "url": "https://www.aibase.com/news/32607",
+      "story_id": "story_57a725f186c5",
+      "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+      "url": "https://www.aibase.com/news/32702",
       "summary": "",
-      "primary_url": "https://www.aibase.com/news/32607",
+      "primary_url": "https://www.aibase.com/news/32702",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "58935fd585c1dc6e080d5e2751c9bba62347248f",
-          "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
-          "url": "https://www.aibase.com/news/32607",
+          "id": "02a144ab95064d4fe5c8b77784d1333298f26f6f",
+          "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+          "url": "https://www.aibase.com/news/32702",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "58935fd585c1dc6e080d5e2751c9bba62347248f",
-          "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
-          "url": "https://www.aibase.com/news/32607",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:15.720795Z",
-      "primary_item": {
-        "id": "58935fd585c1dc6e080d5e2751c9bba62347248f",
-        "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
-        "url": "https://www.aibase.com/news/32607",
-        "summary": "",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_bdf9b4238900",
-      "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-      "url": "https://www.aibase.com/news/32605",
-      "summary": "",
-      "primary_url": "https://www.aibase.com/news/32605",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "0dfb83564c9fcb4f55f721dea56c0725d0af0094",
-          "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-          "url": "https://www.aibase.com/news/32605",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "0dfb83564c9fcb4f55f721dea56c0725d0af0094",
-          "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-          "url": "https://www.aibase.com/news/32605",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:15.720795Z",
-      "primary_item": {
-        "id": "0dfb83564c9fcb4f55f721dea56c0725d0af0094",
-        "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-        "url": "https://www.aibase.com/news/32605",
-        "summary": "",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_c6524b3bb676",
-      "title": "元素灵魂 / Claude-BugHunter / elementalsouls /      Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "summary": "",
-      "primary_url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "source": "github",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "e8e58f8acbc03fad3f5d9560145fa1e9c59f1349",
-          "title": "元素灵魂 / Claude-BugHunter / elementalsouls /      Claude-BugHunter",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T11:28:47.739000Z",
+          "published_at": "2026-12-04T03:04:54.973015Z",
           "summary": null
         },
         {
-          "id": "ccc860b04fd7c8d958f0b0af51c38d11e485a48b",
-          "title": "元素灵魂 / Claude-BugHunter / elementalsouls / Claude-BugHunter",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "source": "GitHub · Trending Today",
+          "id": "6269baeb7f922d50c24310e2a1772eb68c57ccc3",
+          "title": "MiniMax 发布 M4 模型：2.74 万亿参数、百万上下文，国内大模型再添猛将",
+          "url": "https://www.aibase.com/zh/news/32702",
+          "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null,
@@ -1157,25 +1305,25 @@
       ],
       "source_count": 2,
       "source_names": [
-        "GitHub · Trending Today",
-        "github"
+        "AIbase",
+        "Readhub · AI"
       ],
       "items": [
         {
-          "id": "e8e58f8acbc03fad3f5d9560145fa1e9c59f1349",
-          "title": "元素灵魂 / Claude-BugHunter / elementalsouls /      Claude-BugHunter",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T11:28:47.739000Z",
+          "id": "02a144ab95064d4fe5c8b77784d1333298f26f6f",
+          "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+          "url": "https://www.aibase.com/news/32702",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-04T03:04:54.973015Z",
           "summary": null
         },
         {
-          "id": "ccc860b04fd7c8d958f0b0af51c38d11e485a48b",
-          "title": "元素灵魂 / Claude-BugHunter / elementalsouls / Claude-BugHunter",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "source": "GitHub · Trending Today",
+          "id": "6269baeb7f922d50c24310e2a1772eb68c57ccc3",
+          "title": "MiniMax 发布 M4 模型：2.74 万亿参数、百万上下文，国内大模型再添猛将",
+          "url": "https://www.aibase.com/zh/news/32702",
+          "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null,
@@ -1184,415 +1332,97 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:47.739000Z",
-      "primary_item": {
-        "id": "e8e58f8acbc03fad3f5d9560145fa1e9c59f1349",
-        "title": "元素灵魂 / Claude-BugHunter / elementalsouls /      Claude-BugHunter",
-        "url": "https://github.com/elementalsouls/Claude-BugHunter",
-        "summary": "",
-        "source": "github",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_1b52ffc0520a",
-      "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-      "url": "https://www.aibase.com/news/32601",
-      "summary": "",
-      "primary_url": "https://www.aibase.com/news/32601",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "f1f0b09f1c1ca2b36fa6c6e36a7ed1c9c0f8c635",
-          "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-          "url": "https://www.aibase.com/news/32601",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "f1f0b09f1c1ca2b36fa6c6e36a7ed1c9c0f8c635",
-          "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-          "url": "https://www.aibase.com/news/32601",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
         "recency": 1.0,
-        "story_heat": 0.0
+        "story_heat": 0.25
       },
       "category": "industry",
       "reasons": [
+        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:15.720795Z",
+      "earliest_at": "2026-12-04T03:04:54.973015Z",
+      "latest_at": "2026-12-04T03:04:54.973015Z",
       "primary_item": {
-        "id": "f1f0b09f1c1ca2b36fa6c6e36a7ed1c9c0f8c635",
-        "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-        "url": "https://www.aibase.com/news/32601",
+        "id": "02a144ab95064d4fe5c8b77784d1333298f26f6f",
+        "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+        "url": "https://www.aibase.com/news/32702",
         "summary": "",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_ba7e4e05a7c0",
-      "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "story_id": "story_32f300015a90",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
       "summary": "",
-      "primary_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "primary_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "12cbacc41475a83ba73b5092a88acf1293acc7a4",
-          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T23:39:37Z",
-          "summary": null
-        },
-        {
-          "id": "53ed09ab03a27e340264f0d067370a849b7a2b82",
-          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-          "url": "https://news.ycombinator.com/item?id=50693649",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T23:39:37Z",
-          "summary": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "12cbacc41475a83ba73b5092a88acf1293acc7a4",
-          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T23:39:37Z",
-          "summary": null
-        },
-        {
-          "id": "53ed09ab03a27e340264f0d067370a849b7a2b82",
-          "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-          "url": "https://news.ycombinator.com/item?id=50693649",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T23:39:37Z",
-          "summary": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5176,
-      "importance": 0.5176,
-      "importance_score": 0.5176,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8432,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T23:39:37Z",
-      "latest_at": "2026-11-29T23:39:37Z",
-      "primary_item": {
-        "id": "12cbacc41475a83ba73b5092a88acf1293acc7a4",
-        "title": "克劳德和我找到了一颗矮行星候选者 / Claude and I found a dwarf planet candidate",
-        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "summary": "",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_1fb256ce62b7",
-      "title": "光标/插件 / cursor /      plugins",
-      "url": "https://github.com/cursor/plugins",
-      "summary": "",
-      "primary_url": "https://github.com/cursor/plugins",
-      "source": "github",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "be86f99c8fabe7e0c38c29066ae37b2b4b37f1d8",
-          "title": "光标/插件 / cursor /      plugins",
-          "url": "https://github.com/cursor/plugins",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T11:28:47.739000Z",
-          "summary": null
-        },
-        {
-          "id": "e17cae5eb30b6b551476cfdf90ffa5faff33298c",
-          "title": "光标/插件 / cursor / plugins",
-          "url": "https://github.com/cursor/plugins",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "be86f99c8fabe7e0c38c29066ae37b2b4b37f1d8",
-          "title": "光标/插件 / cursor /      plugins",
-          "url": "https://github.com/cursor/plugins",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-30T11:28:47.739000Z",
-          "summary": null
-        },
-        {
-          "id": "e17cae5eb30b6b551476cfdf90ffa5faff33298c",
-          "title": "光标/插件 / cursor / plugins",
-          "url": "https://github.com/cursor/plugins",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null,
-          "summary": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:47.739000Z",
-      "primary_item": {
-        "id": "be86f99c8fabe7e0c38c29066ae37b2b4b37f1d8",
-        "title": "光标/插件 / cursor /      plugins",
-        "url": "https://github.com/cursor/plugins",
-        "summary": "",
-        "source": "github",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_384a36b0aef6",
-      "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-      "url": "https://www.aibase.com/news/32599",
-      "summary": "",
-      "primary_url": "https://www.aibase.com/news/32599",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "a1431d8adf5a09c93fe5cbc134b8f493f856b6c8",
-          "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-          "url": "https://www.aibase.com/news/32599",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
+          "id": "245a7b0abaef0c6c15b0f7364e78746a949a2c69",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T17:01:46Z",
           "summary": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "Google DeepMind"
       ],
       "items": [
         {
-          "id": "a1431d8adf5a09c93fe5cbc134b8f493f856b6c8",
-          "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-          "url": "https://www.aibase.com/news/32599",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-30T11:28:15.720795Z",
+          "id": "245a7b0abaef0c6c15b0f7364e78746a949a2c69",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-01T17:01:46Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
+      "score": 0.7418,
+      "importance": 0.7418,
+      "importance_score": 0.7418,
+      "importance_label": "官方更新",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.4324,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "official",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "official_source",
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-30T11:28:15.720795Z",
-      "latest_at": "2026-11-30T11:28:15.720795Z",
+      "earliest_at": "2026-12-01T17:01:46Z",
+      "latest_at": "2026-12-01T17:01:46Z",
       "primary_item": {
-        "id": "a1431d8adf5a09c93fe5cbc134b8f493f856b6c8",
-        "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-        "url": "https://www.aibase.com/news/32599",
+        "id": "245a7b0abaef0c6c15b0f7364e78746a949a2c69",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
         "summary": "",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_f85e2047fdfb",
-      "title": "Anthropic在理论密码分析领域取得重大突破 / Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "summary": "",
-      "primary_url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "f63a1da0605ad7e9d4ffa0fb62a36f1626eee5c6",
-          "title": "Anthropic在理论密码分析领域取得重大突破 / Anthropic has made a major breakthrough in theoretical cryptanalysis",
-          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T19:54:02Z",
-          "summary": null
-        },
-        {
-          "id": "b4ccc3e7a16cb3af0c597d67822c7f7bc1ee98ec",
-          "title": "Anthropic在理论密码分析领域取得重大突破 / Anthropic has made a major breakthrough in theoretical cryptanalysis",
-          "url": "https://news.ycombinator.com/item?id=50691466",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T19:54:02Z",
-          "summary": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "f63a1da0605ad7e9d4ffa0fb62a36f1626eee5c6",
-          "title": "Anthropic在理论密码分析领域取得重大突破 / Anthropic has made a major breakthrough in theoretical cryptanalysis",
-          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-29T19:54:02Z",
-          "summary": null
-        },
-        {
-          "id": "b4ccc3e7a16cb3af0c597d67822c7f7bc1ee98ec",
-          "title": "Anthropic在理论密码分析领域取得重大突破 / Anthropic has made a major breakthrough in theoretical cryptanalysis",
-          "url": "https://news.ycombinator.com/item?id=50691466",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T19:54:02Z",
-          "summary": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5096,
-      "importance": 0.5096,
-      "importance_score": 0.5096,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7986,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T19:54:02Z",
-      "latest_at": "2026-11-29T19:54:02Z",
-      "primary_item": {
-        "id": "f63a1da0605ad7e9d4ffa0fb62a36f1626eee5c6",
-        "title": "Anthropic在理论密码分析领域取得重大突破 / Anthropic has made a major breakthrough in theoretical cryptanalysis",
-        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-        "summary": "",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
       }
     }
   ]
