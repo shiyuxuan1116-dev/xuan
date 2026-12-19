@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T21:32:54.135804Z",
+  "generated_at": "2026-12-19T07:47:14.374003Z",
   "window_hours": 168,
   "total_items": 20,
   "items": [
     {
       "story_id": "story_91992ed9f82d",
-      "title": "Skydive in the ChatGPT desktop app for Mac",
+      "title": "Codex CLI 0.179.0",
       "url": "https://developers.openai.com/codex/changelog",
       "summary": "",
       "primary_url": "https://developers.openai.com/codex/changelog",
@@ -13,6 +13,26 @@
       "source_name": "Official AI Updates",
       "sources": [
         {
+          "id": "0ed251dc25904813c30aa04dd00249f0ef475873",
+          "title": "Codex CLI 0.179.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T00:00:00Z",
+          "summary": null
+        },
+        {
+          "id": "176a9f3c9e814e62a983b6d1941ea6ec37b3f487",
+          "title": "Codex CLI 0.178.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T00:00:00Z",
+          "summary": null
+        },
+        {
           "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
           "title": "Chat and Work are now in one place",
           "url": "https://developers.openai.com/codex/changelog",
@@ -31,94 +51,34 @@
           "site_id": "official_ai",
           "published_at": "2026-12-14T00:00:00Z",
           "summary": null
-        },
-        {
-          "id": "5db730e56bc5aa958e6103f68c6fc558f2a9c730",
-          "title": "Codex CLI 0.177.4",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
-          "title": "Codex CLI 0.176.1",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
-          "title": "Codex CLI 0.177.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "7b4a4c9bc0ad75974863dbfdafa2efe921e09609",
-          "title": "Codex CLI 0.177.1",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "321e360355181f5b01c6e3c6f366d070e66b8dbc",
-          "title": "Codex CLI 0.177.3",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "dc564cb4ccf38064d41dd3c32a2bfde2eeb8ca2a",
-          "title": "ChatGPT for iOS 1.2026.336",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "31d8062a45c973f23736543ba814ff28dd22866d",
-          "title": "Codex app 26.1209",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "45beeb6f2e674205375ff97297682c3b0b772c54",
-          "title": "Codex CLI 0.175.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T00:00:00Z",
-          "summary": null
         }
       ],
-      "source_count": 10,
+      "source_count": 4,
       "source_names": [
         "OpenAI Codex Changelog"
       ],
       "items": [
         {
+          "id": "0ed251dc25904813c30aa04dd00249f0ef475873",
+          "title": "Codex CLI 0.179.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T00:00:00Z",
+          "summary": null
+        },
+        {
+          "id": "176a9f3c9e814e62a983b6d1941ea6ec37b3f487",
+          "title": "Codex CLI 0.178.0",
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T00:00:00Z",
+          "summary": null
+        },
+        {
           "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
           "title": "Chat and Work are now in one place",
           "url": "https://developers.openai.com/codex/changelog",
@@ -137,100 +97,20 @@
           "site_id": "official_ai",
           "published_at": "2026-12-14T00:00:00Z",
           "summary": null
-        },
-        {
-          "id": "5db730e56bc5aa958e6103f68c6fc558f2a9c730",
-          "title": "Codex CLI 0.177.4",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
-          "title": "Codex CLI 0.176.1",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
-          "title": "Codex CLI 0.177.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "7b4a4c9bc0ad75974863dbfdafa2efe921e09609",
-          "title": "Codex CLI 0.177.1",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "321e360355181f5b01c6e3c6f366d070e66b8dbc",
-          "title": "Codex CLI 0.177.3",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "dc564cb4ccf38064d41dd3c32a2bfde2eeb8ca2a",
-          "title": "ChatGPT for iOS 1.2026.336",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "31d8062a45c973f23736543ba814ff28dd22866d",
-          "title": "Codex app 26.1209",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
-          "summary": null
-        },
-        {
-          "id": "45beeb6f2e674205375ff97297682c3b0b772c54",
-          "title": "Codex CLI 0.175.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T00:00:00Z",
-          "summary": null
         }
       ],
-      "item_count": 10,
-      "duplicate_count": 10,
-      "score": 0.8832,
-      "importance": 0.8832,
-      "importance_score": 0.8832,
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.8414,
+      "importance": 0.8414,
+      "importance_score": 0.8414,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 1.0,
-        "recency": 0.518,
-        "story_heat": 1.0
+        "ai_relevance": 0.98,
+        "recency": 0.4468,
+        "story_heat": 0.75
       },
       "category": "official",
       "reasons": [
@@ -239,11 +119,11 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
+      "earliest_at": "2026-12-14T00:00:00Z",
+      "latest_at": "2026-12-17T00:00:00Z",
       "primary_item": {
-        "id": "2b888eba37149995506846392b5fa23e0076d267",
-        "title": "Skydive in the ChatGPT desktop app for Mac",
+        "id": "0ed251dc25904813c30aa04dd00249f0ef475873",
+        "title": "Codex CLI 0.179.0",
         "url": "https://developers.openai.com/codex/changelog",
         "summary": "",
         "source": "OpenAI Codex Changelog",
@@ -251,139 +131,73 @@
       }
     },
     {
-      "story_id": "story_0eed3d618a97",
-      "title": "NVIDIA Kumo-Labs 表格语言预测模型为法学硕士带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "story_id": "story_3aeade938fba",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "",
-      "primary_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face Blog",
+      "primary_url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "061f4d90723c64c257802ce200ddb2c3a013b1a2",
-          "title": "NVIDIA Kumo-Labs 表格语言预测模型为法学硕士带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-          "source": "Hugging Face Blog",
+          "id": "7ed42910b5d666083aecd4133e72cbc334d9dd4f",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:53Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "061f4d90723c64c257802ce200ddb2c3a013b1a2",
-          "title": "NVIDIA Kumo-Labs 表格语言预测模型为法学硕士带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:53Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.861,
-      "importance": 0.861,
-      "importance_score": 0.861,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 1.0,
-        "recency": 0.9503,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T18:00:53Z",
-      "latest_at": "2026-12-15T18:00:53Z",
-      "primary_item": {
-        "id": "061f4d90723c64c257802ce200ddb2c3a013b1a2",
-        "title": "NVIDIA Kumo-Labs 表格语言预测模型为法学硕士带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-        "summary": "",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_ae32fbd774cb",
-      "title": "Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "summary": "",
-      "primary_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "094966a65d3efb90beb3c75c83f1cbd3638ec412",
-          "title": "Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production",
-          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T18:01:30Z",
+          "published_at": "2026-12-18T08:00:00Z",
           "summary": null
         },
         {
-          "id": "3a050a42be7e1a24924424e89275623924a325bd",
-          "title": "Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+          "id": "12180a751e55065210bc5283a64c8b46dc5d0cd3",
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-15T18:36:08Z",
+          "published_at": "2026-12-18T16:04:39Z",
           "summary": null
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Google DeepMind",
-        "Hacker News · 24h最热"
+        "Hacker News · 24h最热",
+        "OpenAI News"
       ],
       "items": [
         {
-          "id": "094966a65d3efb90beb3c75c83f1cbd3638ec412",
-          "title": "Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production",
-          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-          "source": "Google DeepMind",
+          "id": "7ed42910b5d666083aecd4133e72cbc334d9dd4f",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T18:01:30Z",
+          "published_at": "2026-12-18T08:00:00Z",
           "summary": null
         },
         {
-          "id": "3a050a42be7e1a24924424e89275623924a325bd",
-          "title": "Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+          "id": "12180a751e55065210bc5283a64c8b46dc5d0cd3",
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-15T18:36:08Z",
+          "published_at": "2026-12-18T16:04:39Z",
           "summary": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8601,
-      "importance": 0.8601,
-      "importance_score": 0.8601,
+      "score": 0.8327,
+      "importance": 0.8327,
+      "importance_score": 0.8327,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9504,
+        "ai_relevance": 0.95,
+        "recency": 0.7093,
         "story_heat": 0.25
       },
       "category": "official",
@@ -393,34 +207,34 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T18:01:30Z",
-      "latest_at": "2026-12-15T18:36:08Z",
+      "earliest_at": "2026-12-18T08:00:00Z",
+      "latest_at": "2026-12-18T16:04:39Z",
       "primary_item": {
-        "id": "094966a65d3efb90beb3c75c83f1cbd3638ec412",
-        "title": "Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production",
-        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+        "id": "7ed42910b5d666083aecd4133e72cbc334d9dd4f",
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
         "summary": "",
-        "source": "Google DeepMind",
+        "source": "OpenAI News",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_0040a31503b8",
-      "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "story_id": "story_5fcd222e1512",
+      "title": "Gemini Helium in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
       "summary": "",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "primary_url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
-          "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+          "id": "e680d9081057df3ffdf2f733f5c252579d1b4dce",
+          "title": "Gemini Helium in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T21:10:27Z",
+          "published_at": "2026-12-18T18:58:43Z",
           "summary": null
         }
       ],
@@ -430,27 +244,27 @@
       ],
       "items": [
         {
-          "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
-          "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+          "id": "e680d9081057df3ffdf2f733f5c252579d1b4dce",
+          "title": "Gemini Helium in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T21:10:27Z",
+          "published_at": "2026-12-18T18:58:43Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.849,
-      "importance": 0.849,
-      "importance_score": 0.849,
+      "score": 0.8296,
+      "importance": 0.8296,
+      "importance_score": 0.8296,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.9,
-        "recency": 0.9946,
+        "ai_relevance": 0.95,
+        "recency": 0.8311,
         "story_heat": 0.0
       },
       "category": "official",
@@ -459,64 +273,64 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T21:10:27Z",
-      "latest_at": "2026-12-15T21:10:27Z",
+      "earliest_at": "2026-12-18T18:58:43Z",
+      "latest_at": "2026-12-18T18:58:43Z",
       "primary_item": {
-        "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
-        "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-        "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+        "id": "e680d9081057df3ffdf2f733f5c252579d1b4dce",
+        "title": "Gemini Helium in GitHub Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
         "summary": "",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_3234257a61f6",
-      "title": "判断泡沫 / The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "story_id": "story_e86c773126ef",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "summary": "",
-      "primary_url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI News",
+      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-          "title": "判断泡沫 / The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "source": "OpenAI News",
+          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z",
+          "published_at": "2026-12-18T05:00:13Z",
           "summary": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-          "title": "判断泡沫 / The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "source": "OpenAI News",
+          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z",
+          "published_at": "2026-12-18T05:00:13Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.843,
-      "importance": 0.843,
-      "importance_score": 0.843,
+      "score": 0.8103,
+      "importance": 0.8103,
+      "importance_score": 0.8103,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9501,
+        "ai_relevance": 0.99,
+        "recency": 0.6792,
         "story_heat": 0.0
       },
       "category": "official",
@@ -525,100 +339,34 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T18:00:00Z",
-      "latest_at": "2026-12-15T18:00:00Z",
+      "earliest_at": "2026-12-18T05:00:13Z",
+      "latest_at": "2026-12-18T05:00:13Z",
       "primary_item": {
-        "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-        "title": "判断泡沫 / The judgement bubble",
-        "url": "https://openai.com/index/the-judgement-bubble",
+        "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
         "summary": "",
-        "source": "OpenAI News",
+        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_4a027f04eea3",
-      "title": "Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "story_id": "story_73873f474fc5",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
       "summary": "",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "1977920912d2b729f50086c6a3115a5926464016",
-          "title": "Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T17:30:00Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "1977920912d2b729f50086c6a3115a5926464016",
-          "title": "Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T17:30:00Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8418,
-      "importance": 0.8418,
-      "importance_score": 0.8418,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9432,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T17:30:00Z",
-      "latest_at": "2026-12-15T17:30:00Z",
-      "primary_item": {
-        "id": "1977920912d2b729f50086c6a3115a5926464016",
-        "title": "Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-        "summary": "",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_66e7b70f0312",
-      "title": "GitHub Copilot Fusion 如何节省编码代理任务的能源 / How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-      "summary": "",
-      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "primary_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
       "source": "GitHub AI & ML",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "50a6e7ae88cc14473daf8181983d3b879b1af7d1",
-          "title": "GitHub Copilot Fusion 如何节省编码代理任务的能源 / How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T16:00:00Z",
+          "published_at": "2026-12-18T16:00:00Z",
           "summary": null
         }
       ],
@@ -628,27 +376,27 @@
       ],
       "items": [
         {
-          "id": "50a6e7ae88cc14473daf8181983d3b879b1af7d1",
-          "title": "GitHub Copilot Fusion 如何节省编码代理任务的能源 / How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T16:00:00Z",
+          "published_at": "2026-12-18T16:00:00Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8381,
-      "importance": 0.8381,
-      "importance_score": 0.8381,
+      "score": 0.8073,
+      "importance": 0.8073,
+      "importance_score": 0.8073,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.923,
+        "ai_relevance": 0.87,
+        "recency": 0.7961,
         "story_heat": 0.0
       },
       "category": "official",
@@ -657,232 +405,34 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T16:00:00Z",
-      "latest_at": "2026-12-15T16:00:00Z",
+      "earliest_at": "2026-12-18T16:00:00Z",
+      "latest_at": "2026-12-18T16:00:00Z",
       "primary_item": {
-        "id": "50a6e7ae88cc14473daf8181983d3b879b1af7d1",
-        "title": "GitHub Copilot Fusion 如何节省编码代理任务的能源 / How GitHub Copilot Fusion can save energy on coding agent tasks",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+        "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+        "title": "Adding custom CodeQL queries to Code Scanning",
+        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
         "summary": "",
         "source": "GitHub AI & ML",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_ba2aeecae33d",
-      "title": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能 / Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "story_id": "story_6bce76f2428a",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
       "summary": "",
-      "primary_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "704a9a5f533e56396393d083a295419d0db05004",
-          "title": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能 / Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:47:52Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "704a9a5f533e56396393d083a295419d0db05004",
-          "title": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能 / Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:47:52Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8517,
-      "importance": 0.8517,
-      "importance_score": 0.8517,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.9203,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T15:47:52Z",
-      "latest_at": "2026-12-15T15:47:52Z",
-      "primary_item": {
-        "id": "704a9a5f533e56396393d083a295419d0db05004",
-        "title": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能 / Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-        "summary": "",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_89d93e8c9fdc",
-      "title": "GitHub Copilot now supports computer use in cloud sessions",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-      "summary": "",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-          "title": "GitHub Copilot now supports computer use in cloud sessions",
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-          "title": "GitHub Copilot now supports computer use in cloud sessions",
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8434,
-      "importance": 0.8434,
-      "importance_score": 0.8434,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.9192,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T15:42:40Z",
-      "latest_at": "2026-12-15T15:42:40Z",
-      "primary_item": {
-        "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-        "title": "GitHub Copilot now supports computer use in cloud sessions",
-        "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-        "summary": "",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_4474ad40f155",
-      "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "",
-      "primary_url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.843,
-      "importance": 0.843,
-      "importance_score": 0.843,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9501,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T18:00:00Z",
-      "latest_at": "2026-12-15T18:00:00Z",
-      "primary_item": {
-        "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-        "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-        "url": "https://openai.com/index/dynamic-weird-machine-programming",
-        "summary": "",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_116f61e384ea",
-      "title": "Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-      "summary": "",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
       "source": "Google AI Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "1e62094594bb1ad18cd8098aaddac58add32fb76",
-          "title": "Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z",
+          "published_at": "2026-12-18T16:00:00Z",
           "summary": null
         }
       ],
@@ -892,27 +442,27 @@
       ],
       "items": [
         {
-          "id": "1e62094594bb1ad18cd8098aaddac58add32fb76",
-          "title": "Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z",
+          "published_at": "2026-12-18T16:00:00Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.835,
-      "importance": 0.835,
-      "importance_score": 0.835,
+      "score": 0.8073,
+      "importance": 0.8073,
+      "importance_score": 0.8073,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9501,
+        "recency": 0.7961,
         "story_heat": 0.0
       },
       "category": "official",
@@ -921,64 +471,130 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T18:00:00Z",
-      "latest_at": "2026-12-15T18:00:00Z",
+      "earliest_at": "2026-12-18T16:00:00Z",
+      "latest_at": "2026-12-18T16:00:00Z",
       "primary_item": {
-        "id": "1e62094594bb1ad18cd8098aaddac58add32fb76",
-        "title": "Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
         "summary": "",
         "source": "Google AI Blog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_7b1a45eb0a6a",
-      "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "story_id": "story_75a9bf7d0639",
+      "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
       "summary": "",
-      "primary_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face Blog",
+      "primary_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "1380522b382009764d09a10ae08e5bed0223f929",
-          "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "source": "Hugging Face Blog",
+          "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
+          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:13:08Z",
+          "published_at": "2026-12-18T19:18:01Z",
           "summary": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "1380522b382009764d09a10ae08e5bed0223f929",
-          "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "source": "Hugging Face Blog",
+          "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
+          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:13:08Z",
+          "published_at": "2026-12-18T19:18:01Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8443,
-      "importance": 0.8443,
-      "importance_score": 0.8443,
+      "score": 0.8223,
+      "importance": 0.8223,
+      "importance_score": 0.8223,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.835,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T19:18:01Z",
+      "latest_at": "2026-12-18T19:18:01Z",
+      "primary_item": {
+        "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
+        "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+        "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+        "summary": "",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_d7e1ba763c15",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "",
+      "primary_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "7c41ce35a301c7bb21532533511ec8fc7af1765e",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T08:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "7c41ce35a301c7bb21532533511ec8fc7af1765e",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T08:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8077,
+      "importance": 0.8077,
+      "importance_score": 0.8077,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9127,
+        "recency": 0.7093,
         "story_heat": 0.0
       },
       "category": "official",
@@ -987,34 +603,166 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T15:13:08Z",
-      "latest_at": "2026-12-15T15:13:08Z",
+      "earliest_at": "2026-12-18T08:00:00Z",
+      "latest_at": "2026-12-18T08:00:00Z",
       "primary_item": {
-        "id": "1380522b382009764d09a10ae08e5bed0223f929",
-        "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+        "id": "7c41ce35a301c7bb21532533511ec8fc7af1765e",
+        "title": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "summary": "",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_826ff95d406e",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary": "",
+      "primary_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "4e21c1ad1852e206acfaa27180febb6982728158",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T19:24:18Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "4e21c1ad1852e206acfaa27180febb6982728158",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T19:24:18Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7944,
+      "importance": 0.7944,
+      "importance_score": 0.7944,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.99,
+        "recency": 0.5913,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T19:24:18Z",
+      "latest_at": "2026-12-17T19:24:18Z",
+      "primary_item": {
+        "id": "4e21c1ad1852e206acfaa27180febb6982728158",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
         "summary": "",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_f03449fe69ae",
-      "title": "New ways to build and test with Copilot in the cloud",
-      "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+      "story_id": "story_91706a6749a5",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
       "summary": "",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+      "primary_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T23:34:10Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T23:34:10Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.785,
+      "importance": 0.785,
+      "importance_score": 0.785,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.628,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T23:34:10Z",
+      "latest_at": "2026-12-17T23:34:10Z",
+      "primary_item": {
+        "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
+        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+        "summary": "",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_f4d3a5e10339",
+      "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "summary": "",
+      "primary_url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
-          "title": "New ways to build and test with Copilot in the cloud",
-          "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+          "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
+          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
+          "published_at": "2026-12-18T19:13:01Z",
           "summary": null
         }
       ],
@@ -1024,27 +772,27 @@
       ],
       "items": [
         {
-          "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
-          "title": "New ways to build and test with Copilot in the cloud",
-          "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+          "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
+          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
+          "published_at": "2026-12-18T19:13:01Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8434,
-      "importance": 0.8434,
-      "importance_score": 0.8434,
+      "score": 0.8141,
+      "importance": 0.8141,
+      "importance_score": 0.8141,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.9192,
+        "ai_relevance": 0.87,
+        "recency": 0.834,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1053,100 +801,99 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T15:42:40Z",
-      "latest_at": "2026-12-15T15:42:40Z",
+      "earliest_at": "2026-12-18T19:13:01Z",
+      "latest_at": "2026-12-18T19:13:01Z",
       "primary_item": {
-        "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
-        "title": "New ways to build and test with Copilot in the cloud",
-        "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+        "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
+        "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+        "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
         "summary": "",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_d2e5e381a1ad",
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "story_id": "story_057414f2b5dc",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
       "summary": "",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-      "source": "Google AI Blog",
+      "primary_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source": "Google DeepMind",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "dc401b67c72334a9076626d6dd5d7b4d9597612f",
-          "title": "How scientists really use AI, according to new data",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-          "source": "Google AI Blog",
+          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:00:00Z",
+          "published_at": "2026-12-16T20:03:38Z",
           "summary": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Google AI Blog"
+        "Google DeepMind"
       ],
       "items": [
         {
-          "id": "dc401b67c72334a9076626d6dd5d7b4d9597612f",
-          "title": "How scientists really use AI, according to new data",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-          "source": "Google AI Blog",
+          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:00:00Z",
+          "published_at": "2026-12-16T20:03:38Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8278,
-      "importance": 0.8278,
-      "importance_score": 0.8278,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9098,
+        "ai_relevance": 0.91,
+        "recency": 0.4221,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-15T15:00:00Z",
-      "latest_at": "2026-12-15T15:00:00Z",
+      "earliest_at": "2026-12-16T20:03:38Z",
+      "latest_at": "2026-12-16T20:03:38Z",
       "primary_item": {
-        "id": "dc401b67c72334a9076626d6dd5d7b4d9597612f",
-        "title": "How scientists really use AI, according to new data",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+        "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
         "summary": "",
-        "source": "Google AI Blog",
+        "source": "Google DeepMind",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_b998739adf02",
-      "title": "Meesho 如何让 AI 清除低风险的拉取请求 / How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "story_id": "story_7937d54a3be5",
+      "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
       "summary": "",
-      "primary_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "primary_url": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
-          "title": "Meesho 如何让 AI 清除低风险的拉取请求 / How Meesho lets AI clear low-risk pull requests",
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "id": "1df426554047a014cf6262e649a7cfdd6742071c",
+          "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T08:00:00Z",
+          "published_at": "2026-12-18T11:30:00Z",
           "summary": null
         }
       ],
@@ -1156,27 +903,27 @@
       ],
       "items": [
         {
-          "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
-          "title": "Meesho 如何让 AI 清除低风险的拉取请求 / How Meesho lets AI clear low-risk pull requests",
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "id": "1df426554047a014cf6262e649a7cfdd6742071c",
+          "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T08:00:00Z",
+          "published_at": "2026-12-18T11:30:00Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.82,
-      "importance": 0.82,
-      "importance_score": 0.82,
+      "score": 0.8063,
+      "importance": 0.8063,
+      "importance_score": 0.8063,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8223,
+        "recency": 0.7461,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1185,34 +932,100 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T08:00:00Z",
-      "latest_at": "2026-12-15T08:00:00Z",
+      "earliest_at": "2026-12-18T11:30:00Z",
+      "latest_at": "2026-12-18T11:30:00Z",
       "primary_item": {
-        "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
-        "title": "Meesho 如何让 AI 清除低风险的拉取请求 / How Meesho lets AI clear low-risk pull requests",
-        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "id": "1df426554047a014cf6262e649a7cfdd6742071c",
+        "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
         "summary": "",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_1fb34cedef65",
-      "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
-      "url": "https://www.aibase.com/news/32912",
+      "story_id": "story_224080d5625f",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
       "summary": "",
-      "primary_url": "https://www.aibase.com/news/32912",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "160ab760979daeefe0dc02461d795de50b51168a",
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "160ab760979daeefe0dc02461d795de50b51168a",
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7668,
+      "importance": 0.7668,
+      "importance_score": 0.7668,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.5711,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T17:00:00Z",
+      "latest_at": "2026-12-17T17:00:00Z",
+      "primary_item": {
+        "id": "160ab760979daeefe0dc02461d795de50b51168a",
+        "title": "Introducing EmbeddingGemma for Biomedicine",
+        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_2ed18261e0f5",
+      "title": "Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证",
+      "url": "https://www.aibase.com/news/32989",
+      "summary": "",
+      "primary_url": "https://www.aibase.com/news/32989",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "1d262b0f7dd2ef78c037b1786eba561c6684f962",
-          "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
-          "url": "https://www.aibase.com/news/32912",
+          "id": "66aa45d766365e20fbf41152cfe0c087ddf2f0c0",
+          "title": "Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证",
+          "url": "https://www.aibase.com/news/32989",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T18:32:54.135804Z",
+          "published_at": "2026-12-18T17:47:14.374003Z",
           "summary": null
         }
       ],
@@ -1222,62 +1035,127 @@
       ],
       "items": [
         {
-          "id": "1d262b0f7dd2ef78c037b1786eba561c6684f962",
-          "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
-          "url": "https://www.aibase.com/news/32912",
+          "id": "66aa45d766365e20fbf41152cfe0c087ddf2f0c0",
+          "title": "Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证",
+          "url": "https://www.aibase.com/news/32989",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T18:32:54.135804Z",
+          "published_at": "2026-12-18T17:47:14.374003Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7347,
+      "importance": 0.7347,
+      "importance_score": 0.7347,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9576,
+        "recency": 0.817,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-15T18:32:54.135804Z",
-      "latest_at": "2026-12-15T18:32:54.135804Z",
+      "earliest_at": "2026-12-18T17:47:14.374003Z",
+      "latest_at": "2026-12-18T17:47:14.374003Z",
       "primary_item": {
-        "id": "1d262b0f7dd2ef78c037b1786eba561c6684f962",
-        "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
-        "url": "https://www.aibase.com/news/32912",
+        "id": "66aa45d766365e20fbf41152cfe0c087ddf2f0c0",
+        "title": "Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证",
+        "url": "https://www.aibase.com/news/32989",
         "summary": "",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_97201f1d0630",
-      "title": "GitHub Enterprise Server 3.23 现已全面发布 / GitHub Enterprise Server 3.23 is now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+      "story_id": "story_2bce7c1a0227",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "summary": "",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+      "primary_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7937,
+      "importance": 0.7937,
+      "importance_score": 0.7937,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.6319,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T00:00:00Z",
+      "latest_at": "2026-12-18T00:00:00Z",
+      "primary_item": {
+        "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "summary": "",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_dbcf50ad338d",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "summary": "",
+      "primary_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "662c479a85ed4cc8a4a157ad864caee57e6ddb31",
-          "title": "GitHub Enterprise Server 3.23 现已全面发布 / GitHub Enterprise Server 3.23 is now generally available",
-          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+          "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
+          "title": "Separate policy for Copilot in GitHub Mobile",
+          "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T20:55:08Z",
+          "published_at": "2026-12-18T13:32:36Z",
           "summary": null
         }
       ],
@@ -1287,27 +1165,27 @@
       ],
       "items": [
         {
-          "id": "662c479a85ed4cc8a4a157ad864caee57e6ddb31",
-          "title": "GitHub Enterprise Server 3.23 现已全面发布 / GitHub Enterprise Server 3.23 is now generally available",
-          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+          "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
+          "title": "Separate policy for Copilot in GitHub Mobile",
+          "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T20:55:08Z",
+          "published_at": "2026-12-18T13:32:36Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8424,
-      "importance": 0.8424,
-      "importance_score": 0.8424,
+      "score": 0.8103,
+      "importance": 0.8103,
+      "importance_score": 0.8103,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.991,
+        "ai_relevance": 0.91,
+        "recency": 0.7684,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1316,100 +1194,34 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T20:55:08Z",
-      "latest_at": "2026-12-15T20:55:08Z",
+      "earliest_at": "2026-12-18T13:32:36Z",
+      "latest_at": "2026-12-18T13:32:36Z",
       "primary_item": {
-        "id": "662c479a85ed4cc8a4a157ad864caee57e6ddb31",
-        "title": "GitHub Enterprise Server 3.23 现已全面发布 / GitHub Enterprise Server 3.23 is now generally available",
-        "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+        "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
+        "title": "Separate policy for Copilot in GitHub Mobile",
+        "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
         "summary": "",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_aaba4e5903a3",
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "story_id": "story_82e2ef08ecd1",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "summary": "",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "59d139694d33c4072ed4c01f58bbd38d49874320",
-          "title": "3 things we learned from 60 million AI interactions",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T14:00:00Z",
-          "summary": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "59d139694d33c4072ed4c01f58bbd38d49874320",
-          "title": "3 things we learned from 60 million AI interactions",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T14:00:00Z",
-          "summary": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8254,
-      "importance": 0.8254,
-      "importance_score": 0.8254,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8967,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T14:00:00Z",
-      "latest_at": "2026-12-15T14:00:00Z",
-      "primary_item": {
-        "id": "59d139694d33c4072ed4c01f58bbd38d49874320",
-        "title": "3 things we learned from 60 million AI interactions",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-        "summary": "",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_6276ecf02783",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "summary": "",
-      "primary_url": "https://openai.com/index/enterprise-ai-in-2027",
+      "primary_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "id": "33b3b2f58129888631c781ea736ae1c60605f437",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T06:00:00Z",
+          "published_at": "2026-12-18T00:00:00Z",
           "summary": null
         }
       ],
@@ -1419,27 +1231,27 @@
       ],
       "items": [
         {
-          "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "id": "33b3b2f58129888631c781ea736ae1c60605f437",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T06:00:00Z",
+          "published_at": "2026-12-18T00:00:00Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8158,
-      "importance": 0.8158,
-      "importance_score": 0.8158,
+      "score": 0.8017,
+      "importance": 0.8017,
+      "importance_score": 0.8017,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7989,
+        "ai_relevance": 0.99,
+        "recency": 0.6319,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1448,34 +1260,100 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T06:00:00Z",
-      "latest_at": "2026-12-15T06:00:00Z",
+      "earliest_at": "2026-12-18T00:00:00Z",
+      "latest_at": "2026-12-18T00:00:00Z",
       "primary_item": {
-        "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-        "title": "AI use is accelerating. So is the gap between companies.",
-        "url": "https://openai.com/index/enterprise-ai-in-2027",
+        "id": "33b3b2f58129888631c781ea736ae1c60605f437",
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
         "summary": "",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_9f10a6c324c4",
-      "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-      "url": "https://www.aibase.com/news/32909",
+      "story_id": "story_5004236b2894",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
       "summary": "",
-      "primary_url": "https://www.aibase.com/news/32909",
+      "primary_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "aa9543d28d77dbdd0e76b0901eb1c2185b4d44c7",
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:00:00Z",
+          "summary": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "aa9543d28d77dbdd0e76b0901eb1c2185b4d44c7",
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:00:00Z",
+          "summary": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7668,
+      "importance": 0.7668,
+      "importance_score": 0.7668,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.5711,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T17:00:00Z",
+      "latest_at": "2026-12-17T17:00:00Z",
+      "primary_item": {
+        "id": "aa9543d28d77dbdd0e76b0901eb1c2185b4d44c7",
+        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+        "summary": "",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_d0fbdd62f50b",
+      "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
+      "url": "https://www.aibase.com/news/32990",
+      "summary": "",
+      "primary_url": "https://www.aibase.com/news/32990",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b960a5b0efc8e30e7bf90d7fe8c60d54811e0064",
-          "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-          "url": "https://www.aibase.com/news/32909",
+          "id": "9f33f6d6f5187796ba326ea106b3492d08c0b21e",
+          "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
+          "url": "https://www.aibase.com/news/32990",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T16:32:54.135804Z",
+          "published_at": "2026-12-18T17:47:14.374003Z",
           "summary": null
         }
       ],
@@ -1485,40 +1363,39 @@
       ],
       "items": [
         {
-          "id": "b960a5b0efc8e30e7bf90d7fe8c60d54811e0064",
-          "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-          "url": "https://www.aibase.com/news/32909",
+          "id": "9f33f6d6f5187796ba326ea106b3492d08c0b21e",
+          "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
+          "url": "https://www.aibase.com/news/32990",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T16:32:54.135804Z",
+          "published_at": "2026-12-18T17:47:14.374003Z",
           "summary": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7551,
-      "importance": 0.7551,
-      "importance_score": 0.7551,
+      "score": 0.7347,
+      "importance": 0.7347,
+      "importance_score": 0.7347,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9303,
+        "recency": 0.817,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-15T16:32:54.135804Z",
-      "latest_at": "2026-12-15T16:32:54.135804Z",
+      "earliest_at": "2026-12-18T17:47:14.374003Z",
+      "latest_at": "2026-12-18T17:47:14.374003Z",
       "primary_item": {
-        "id": "b960a5b0efc8e30e7bf90d7fe8c60d54811e0064",
-        "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-        "url": "https://www.aibase.com/news/32909",
+        "id": "9f33f6d6f5187796ba326ea106b3492d08c0b21e",
+        "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
+        "url": "https://www.aibase.com/news/32990",
         "summary": "",
         "source": "AIbase",
         "source_name": "AIbase"
