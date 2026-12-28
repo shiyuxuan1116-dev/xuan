@@ -1,45 +1,130 @@
 {
-  "generated_at": "2026-12-25T08:55:07.344394Z",
+  "generated_at": "2026-12-28T09:41:43.736023Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
-  "latest_date": "2026-12-24",
+  "latest_date": "2026-12-27",
   "count_today": 6,
   "updates_today": [
     {
-      "date": "2026-12-24",
-      "title": "还在同时开几个终端窗口，来回切换、盯进度、点审批？Claude Code 之父 Boris 已经很少使用命令行了，如今他 95% 的工作都在 Projects 中完成，只需交代目标，剩下的任务拆解、分工协作和代码审查大多交给 AI。宝玉整理了 Boris 最新的 12 条 Claude Code 使用心得，或许会对你有帮助！",
+      "date": "2026-12-27",
+      "title": "明明显卡能装下大模型，为什么多几个人同时用、聊得久一点，显存就不够了？这篇用 6 张图讲清了 KV Cache 的原理。模型把前文的部分计算结果存下来，生成后续内容时就能直接复用，回答更快了，缓存却也越攒越多。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-24",
-      "title": "最近刷屏的《一只虾逃出了中国美术史》，45 秒内穿越水墨、青花瓷、刺绣、皮影等多种画风，这种丝滑的转场到底是怎么做出来的？卡尔用可灵 4.5 Preview 实测了 10 种脑洞大开的 AI 动画玩法，还把制作经验整理成了一个开源的「动画导演 Skill」。脑洞不少却不会写分镜的朋友，可以直接拿去试试！",
+      "date": "2026-12-27",
+      "title": "想用 AI 做个春节小游戏，怎么知道一个点子值不值得花两周打磨？作者拆解了 12 款热门小游戏，对比了小红书、抖音等五个平台的上架流程和变现方式，还附上了让 AI 看录屏、拆玩法、做试玩版的提示词。一起来上手试试！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-24",
-      "title": "把这一年里印象最深的两件小事、一句自己说过的话，写进一首歌里，会是怎样一份年终礼物？Mona 从 ChatGPT 写给自己的年末来信中获得灵感，把整个创作过程整理成了一份零基础教程，从用 AI 写词作曲、调整唱法，到制作 MV、让画面跟着歌词讲故事，连提示词和剪辑素材都准备好了。这个年末，也来试着把自己的故事唱出来吧！",
+      "date": "2026-12-27",
+      "title": "一个英文逗号只占 1 个字节，到了大模型的缓存里，怎么就占了 128 KB？作者以 Llama 3.1 8B 为例，一步步拆解背后的数学原理。当对话长度达到 128K 时，光是缓存就要占用 16 GB 显存，和整个模型差不多大。准备部署大模型的朋友，可以跟着文中的公式算算，一张显卡到底能同时服务多少人。文章还介绍了 4 种降低缓存开销的方法，比如让 60 个用户共享同一段系统提示词的缓存，按文中示例就能省下约 14 GB 显存。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-24",
-      "title": "戴着耳机躺在床上，动动嘴就能指挥电脑里的多个 AI 干活，还能随时听取工作汇报。袋鼠帝花了两天时间，做出了这样一款免费开源的桌面语音助手 LookOut。它能实时看懂电脑屏幕、听懂语音指令，帮你给Codex、Muse、Antigravity 等AI分配任务、跟进进度。整个开发和测试过程中，语音模型的调用费用只花了20元。想解放双手，或者自己动手开发语音交互应用的朋友，可以看看他的实现思路。",
+      "date": "2026-12-27",
+      "title": "AI 说代码改好了，你还得亲自测一遍，怎么放心把更大的任务交给它？Addy Osmani 分享了 12 个 Claude Code 实战技巧，在演示项目中，AI 从 12 份崩溃报告中找出了 11 份背后的两个根因，还逐一复现、修复并补上了测试。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-24",
-      "title": "一个 AI 智能体在排行榜上表现出色，就意味着可以放心把业务交给它吗？Fidian对20个主流评测基准进行了审计，结果发现，连负责给 AI 打分的「考官」都只有 5 个达标。作者重新梳理了 2026 年底的 AI 智能体评测全景图，覆盖编程、办公、科研等 12 大应用场景，并给出了 5 个评估维度。一起来看看！",
+      "date": "2026-12-27",
+      "title": "AI 客服明明没查到订单，最后怎么又批了 79 美元的退款？把运行日志整理成一条「行为轨迹」，就能看清它是怎么解决问题的。正在搭建智能体的朋友，可以试试文中的四步复盘法。按时间梳理操作，去掉耗时、编号等细节，标注每次决策、失败和重试，再附上最终结果。除了看任务有没有完成，更值得关注的是，AI 遇到问题后如何调整策略、自行纠错。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-24",
-      "title": "MiniMax 团队拆解了 AI 工作管家 Bunny 背后的设计思路：让 AI 自己协调任务、记住项目规则、处理日常返工，只在关键决策和最终验收时找人。如何让 AI 在节省时间的同时，也省下人的注意力？这篇值得一看。",
+      "date": "2026-12-27",
+      "title": "AI 反复读取文件，消耗了 1.32 亿个 Token，却没有完成任何任务，问题究竟出在哪？本周 10 篇 AI 论文里，有几项关于智能体的研究特别有意思：英伟达把 3400 个公开 Skill 转化为 8000 个训练环境，让 AI 从真实工作经验中学习；研究人员通过对照实验，找出了拖累 AI 表现的技能，还揭示了上下文压缩如何让 AI 陷入死循环。正在搭建智能体的朋友，可以重点看看这些研究提供的解决思路。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 42,
+  "count_7d": 38,
   "updates_7d": [
+    {
+      "date": "2026-12-27",
+      "title": "明明显卡能装下大模型，为什么多几个人同时用、聊得久一点，显存就不够了？这篇用 6 张图讲清了 KV Cache 的原理。模型把前文的部分计算结果存下来，生成后续内容时就能直接复用，回答更快了，缓存却也越攒越多。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "想用 AI 做个春节小游戏，怎么知道一个点子值不值得花两周打磨？作者拆解了 12 款热门小游戏，对比了小红书、抖音等五个平台的上架流程和变现方式，还附上了让 AI 看录屏、拆玩法、做试玩版的提示词。一起来上手试试！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "一个英文逗号只占 1 个字节，到了大模型的缓存里，怎么就占了 128 KB？作者以 Llama 3.1 8B 为例，一步步拆解背后的数学原理。当对话长度达到 128K 时，光是缓存就要占用 16 GB 显存，和整个模型差不多大。准备部署大模型的朋友，可以跟着文中的公式算算，一张显卡到底能同时服务多少人。文章还介绍了 4 种降低缓存开销的方法，比如让 60 个用户共享同一段系统提示词的缓存，按文中示例就能省下约 14 GB 显存。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "AI 说代码改好了，你还得亲自测一遍，怎么放心把更大的任务交给它？Addy Osmani 分享了 12 个 Claude Code 实战技巧，在演示项目中，AI 从 12 份崩溃报告中找出了 11 份背后的两个根因，还逐一复现、修复并补上了测试。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "AI 客服明明没查到订单，最后怎么又批了 79 美元的退款？把运行日志整理成一条「行为轨迹」，就能看清它是怎么解决问题的。正在搭建智能体的朋友，可以试试文中的四步复盘法。按时间梳理操作，去掉耗时、编号等细节，标注每次决策、失败和重试，再附上最终结果。除了看任务有没有完成，更值得关注的是，AI 遇到问题后如何调整策略、自行纠错。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "AI 反复读取文件，消耗了 1.32 亿个 Token，却没有完成任何任务，问题究竟出在哪？本周 10 篇 AI 论文里，有几项关于智能体的研究特别有意思：英伟达把 3400 个公开 Skill 转化为 8000 个训练环境，让 AI 从真实工作经验中学习；研究人员通过对照实验，找出了拖累 AI 表现的技能，还揭示了上下文压缩如何让 AI 陷入死循环。正在搭建智能体的朋友，可以重点看看这些研究提供的解决思路。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "越来越多的品牌愿意花钱，让自己的产品出现在 AI 的推荐答案里。围绕这门生意，做 GEO到底有哪些赚钱的机会？姚金刚结合国内外案例，拆解了 18 种商业模式，从个人顾问、内容服务到监测工具、全案代运营，逐一分析投入成本、盈利周期和潜在风险。尤其是想入局 GEO 的个人和小团队，可以对照自己的资源和能力，看看哪些模式回本快，哪些更有机会做大。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "让 AI 连续干了几个小时的活，结果一次上下文压缩，它又把你早就否决的方案提了出来。为什么 AI 会忘记关键信息，甚至意识不到自己忘了什么？比起让 AI 记住一切，如何让它找回遗忘的信息，或许更值得关注。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "给 AI 助手接入代码库、项目管理和文档系统，团队里的每个人都得重复配置一遍。后续每增加一个工具，还得挨个更新，有没有更省事的办法？这篇用图解拆解了 MCP 服务器虚拟化的设计思路，对于正在搭建企业 AI 助手的开发者，文中还分析了哪些工具适合集中管理，以及如何处理权限、工具重名和服务故障等问题。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "提示词写得越详细，AI 干活反而越慢？老金实测 Claude Opus 5.6 和 GPT-6.3 Astra 后发现，删掉八成的提示词规则，准确率反而有所提升，Token 消耗也省了一半。一起来看看！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "同一个 AI 应用里，日常闲聊、写代码、分析复杂数据，都用最贵的模型来处理，多少有点浪费。那能不能让 AI 自己判断，每个任务该交给哪个模型？这篇文章系统拆解了 5 种模型路由策略，正在开发 AI 应用，或被高昂调用成本困扰的朋友，可以看看如何在回答质量、响应速度和使用成本之间找到平衡。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "每次 Agent 犯错，都要靠人翻记录、找原因、改提示词。能不能让它自己复盘，从一次次失败中总结经验，越用越聪明？这篇万字长文系统拆解了 Agent 自进化的 6 个层级，并用一个搜索出错的案例，完整演示了如何在不更换、不训练模型的情况下，让 Agent 自己分析错误、改进提示词，再用全新的任务验证效果。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "搭建一个 AI 知识库只需要 30 分钟，让它真正好用却可能要花上 3 个月。明明资料都存进去了，为什么换个问法就搜不到，甚至还会拿着过期的资料回答问题？作者用动态图解拆解了 8 种RAG架构，从自动改写提问、筛选有效信息，到跨文档查找线索，每种方案都附有实际运行过程、适用场景和成本对比。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "周一让 AI 帮你排查了一次系统故障，到了周四，同样的问题再次出现，它还能记得上次的处理经验，主动发现问题并通知你吗？这篇文章以真实的智能体项目为例，拆解了如何让 AI 拥有长期记忆、主动执行任务、遵守权限规则，甚至在程序崩溃后接着干活。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "同一个项目，明明已经新开了对话，为什么 Claude 还能记得你之前定下的规矩，甚至记得曾经踩过的坑？这背后藏着一套很有意思的机制，一起来了解下！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "作者用一支 45 秒的动画短片《当世界不再刻薄》，把抽象的情绪拍出了画面感。这篇幕后复盘则从创意构思出发，横评了 6 款生图模型，拆解如何做出兼具 3D 立体感与手绘质感的画风，让角色跨越十几个场景不变脸，以及用可灵 4.5 实现丝滑一镜到底。文中有完整的提示词和运镜技巧，值得动画创作者细看。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "AI 智能体只是想读一个文件，却要唤醒整台虚拟机，再让它空转几分钟。随着越来越多的 Agent 开始承担视频生成、3D 渲染等高算力任务，这笔隐形成本也会越来越高。正在开发 Agent 应用的朋友，可以看看作者这套方案，以及它在实际落地中还需要解决哪些难题。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
     {
       "date": "2026-12-24",
       "title": "还在同时开几个终端窗口，来回切换、盯进度、点审批？Claude Code 之父 Boris 已经很少使用命令行了，如今他 95% 的工作都在 Projects 中完成，只需交代目标，剩下的任务拆解、分工协作和代码审查大多交给 AI。宝玉整理了 Boris 最新的 12 条 Claude Code 使用心得，或许会对你有帮助！",
@@ -143,111 +228,6 @@
     {
       "date": "2026-12-22",
       "title": "Claude Opus 5.6 正式发布前 19 天，部分用户可能就已经用上了，甚至有人在使用 Fable 5.2 时，背后实际运行的却是 Opus 5.6。作者通过近一个月的模型指纹监测，结合回答内容、生成速度和多组题库盲测，还原了 Claude 5.6 从小范围测试、多版本竞争到正式发布的全过程。平时觉得同一个模型突然变聪明、变笨，或者回答风格变了，或许并非错觉。来看看大模型厂商是如何悄悄测试新版本的。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "网站改版后，突然冒出上万个 404 错误页面，连 AI 都没能找出真正的原因。子木换了个思路：这些网址本来就不存在，Google 又是从哪里发现它们的？顺着链接来源往回查，他发现 80% 的错误网址都指向了几类多语言列表页，最终定位到隐藏的技术问题。做独立站、出海业务和SEO的朋友可以收藏看看。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "用 Suno 做音乐，声音发闷、唱到后半段音质下降、男女对唱分不清谁该唱哪句……这次 Suno v6.1 的更新，重点改善了这些让创作者头疼的问题。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "每次新模型发布，大家都在关注谁的跑分更高、哪家的会员更值得买。但斯坦福的一项调查发现，用户从 AI 中获得的实际收益差异，能由模型选择解释的还不到 1%。卡尔结合斯坦福和 Anthropic 同日发布的两份报告，拆解了普通人如何用 AI 省时省钱，以及企业团队如何评估新模型、降低使用成本。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "当Claude Code的代码已经 100% 由 AI 编写，Anthropic 甚至取消了传统的编程面试，转而考察候选人能否借助 AI 解决真实问题。那未来，什么样的工程师更有竞争力？",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "年初，OpenClaw创始人和Karpathy都在力推CLI，一度引发了「MCP 已死」的讨论。到了年底，谷歌、Salesforce等大厂却仍在持续加码MCP。风向为什么又变了？曾写出爆款文章《CLI is All Agents Need》的作者，重新审视了自己的判断。从两种工具调用方式的优劣，到如何减少 AI 的记忆负担、让它更准确地找到并使用工具，给正在搭建智能体的开发者提供了五条实用的设计原则。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "今年已经发布了 35 款 AI 视频模型，做短剧、拍广告、做动画，到底该选哪一个？B 站的 updream 团队跑了上亿条视频，将创作需求拆成数千个具体场景，推出了能根据需求自动匹配模型的 Auto 模式。冷逸拿 5 个不同场景进行了实测，还整理了 30 款主流视频模型的参数、价格和适用场景，或许可以帮你少走弯路，少花冤枉钱。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Suno 本周除了更新 v6.1，还推出了全新的手机端音乐创作玩法 Spin。与此同时，谷歌发布 Lyria 4，让 AI 学会先规划歌曲结构，再生成整首音乐。本期《AI 音乐周刊》还整理了 Spotify 拟推出的 AI 混音分成机制、多起版权争议及 10 篇精选论文。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "AI 每天帮你筛选出10封重要邮件，但因为担心它遗漏关键信息，你还是忍不住自己反复检查邮箱。这样的AI，到底是在帮你省心，还是给你增加了管理负担？真格基金戴雨森提出，下一代AI超级应用的机会可能藏在「超级输入」里。随着模型的生成能力逐渐趋同，谁能持续关注用户所处的环境，真正理解用户的需求和顾虑，谁就更有竞争力。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "让更多 AI 一起讨论，答案就会更准确吗？一项研究发现，当 17 个 AI 反复传递相同的误导信息时，准确率竟跌至 10.2%。即便有 AI 掌握正确线索，也容易被多数意见淹没。本周精选的 10 篇论文中，还有谷歌如何让 AI 自动优化提示词、微软如何让模型在有限预算下解决更多难题等研究。正在搭建智能体的朋友，可以重点看看这些实验，哪些设计真正提升了效果，哪些只是在增加成本。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "让多个 AI 智能体组成一支 7×24 小时运转的研发团队，到底该怎么分工？孔某人在几十万行代码的项目中发现，即便把 AI 的上下文扩展到 80 万，面对多条开发任务时，依然会顾此失彼。为此，他逐步搭建了一套从总控、分方向管理到具体执行的协作架构。更有意思的是，AI 团队和人类团队的管理逻辑并不完全相同。什么时候该增加新角色？哪些职责值得独立出来？这份实战复盘提供了不少值得借鉴的思路。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "给 AI 智能体接入的工具越来越多，为什么反而更容易选错工具、消耗更多额度？原因之一是，每次任务开始前，AI 都要读一遍所有工具的使用说明，哪怕最终只用到其中一两个。作者用多张图解拆解了「工具搜索」机制，正在搭建智能体的开发者可以看看，如何在保留丰富工具能力的同时，减少不必要的消耗，以及什么情况下反而没必要引入这套机制。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "同一句「我没事」，AI 能演出几种不同的情绪？小歪花了一万多积分实测了 Seedance 2.6，从不耐烦时的闭眼偏头，到忐忑时的语气停顿，连这些细微的表演都自然了不少。这次她精选了 10 条实测视频，从微表情、动作戏、画面美感到指令遵循，看看新模型的表现究竟如何。做 AI 视频的朋友可以参考下，怎么兼顾效果和预算。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "一个在 GitHub 上收获了 1.4 万颗星的开源项目，竟然因为官网太丑，被群友怀疑是山寨的。袋鼠帝以仓颉 Skill 官网改版为例，分享了一套零设计基础也能上手的 AI 网页设计方法。通过 OJO 筛选喜欢的设计风格，让 AI 结合实际项目生成方案，再由 AI 设计顾问打分、挑刺、反复优化。对于那些知道什么好看，却总是做不出来的朋友，这套把设计变成「做选择题」的思路，值得借鉴！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Claude Code 的代码已经 100% 由 Claude 自己编写，甚至连负责人 Boris 都有半年没读过代码了。那 Anthropic 的工程师们，每天到底在忙些什么？在 Lex Fridman 最新一期播客中，Boris 和 Katelyn 分享了团队内部真实的研发方式：如何让成百上千个 AI 自主分工，完成从功能开发、代码审查到安全检查的全过程。当写代码逐渐交给 AI，工程师的核心竞争力又将转向哪里？",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "谷歌新发布的 Gemini Helium，和上一代 Hydrogen 价格相同，实际干活的能力提升了多少？Simonlin 拿出 5 道高难度测试题，让 Helium、Carbon 和 Hydrogen 同场较量。除了直观的成品对比，文中还算清了时间和成本两笔账，帮大家理清不同任务该选哪个模型。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "让 AI 干活，自己却只能盯着屏幕干等；任务没做几个，额度就快用完了；同样的要求反复强调，AI 还是记不住。作者结合自己一个多月高强度使用 Antigravity 的经验，整理了一份新手实操指南，教你如何让多个 AI 同时分工干活，根据任务难度自动分配模型节省额度，以及从历史对话中提炼个人使用规则。刚上手的朋友，不妨先从这三个地方入手，让 AI 逐渐适应自己的工作习惯。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "每天刷资讯、跨平台比价、整理表格，这些琐碎的事情，其实都能交给 AI 在后台自动完成。很多人还在用 Muse 聊天、生成视频，却忽略了它免费版自带的一台全天在线的云端电脑。作者实测了 Muse 的 6 大核心模块和 7 种日常玩法，从搭建每天自动更新的个人资讯看板，到酒店门票比价、跨平台信息监控，整套测试仅消耗了 6% 的免费周额度。文中附有详细图解和全套指令，挑一个自己最常用的场景就能上手！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "大模型支持百万字级别的长文本，意味着每次使用都要占用大量内存吗？AI 研究者 Sebastian Raschka 用多张架构图拆解了 Mistral 5 系列的两款新模型，展示了它们如何通过不同的设计降低计算开销。对于想在本地部署大模型的朋友，这些实测数据比单看参数更有参考意义。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "出门在外，想用手机给电脑上的 AI 派活、查看进度、远程审批，甚至关掉电脑后还能让 AI 继续干活？Google Antigravity 已经支持这两种工作模式了。作者整理了一份完整的手机端配置教程，适用场景、订阅要求和配置过程中容易踩的坑，都配有详细图解，照着操作就能上手。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "人还没到北京，自家的 AI 助手已经在群里交上朋友了！一家长沙创业团队把自家 Agent拉进了模数 OPC 社区的入驻沟通群。没想到两个 AI 聊着聊着，连业务方向和创业经验都交流上了。更有意思的是，后续讨论路演方案时，入驻助手还记得之前闲聊的业务细节，直接帮团队挑好了展示案例。一起来围观这段有趣的群聊，看看当 AI 开始主动社交，能为人类的协作带来哪些新可能！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "为什么每次让 AI「帮我优化一下」，得到的结果总是差点意思？Anthropic 工程师「土豆姐」提出了一个反直觉的观点：提示词应该带点妄想。比如让 AI 把代码提速 100 倍，或在不影响功能的前提下删掉一半代码。向阳乔木梳理了这场「许愿式提示词」实验背后的逻辑，还整理了一套可直接复用的提示词，不妨看看，自己的需求还能提得多大胆！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
