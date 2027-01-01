@@ -1,55 +1,155 @@
 {
-  "generated_at": "2026-12-29T09:25:07.123856Z",
+  "generated_at": "2027-01-01T09:39:24.732619Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
-  "latest_date": "2026-12-28",
-  "count_today": 8,
+  "latest_date": "2026-12-31",
+  "count_today": 7,
   "updates_today": [
     {
-      "date": "2026-12-28",
-      "title": "这篇零基础教程用一辆 F1 赛车演示了「先 2D 再 3D」的建模流程。先用白底图确定轮廓和比例，再让 AI 建模、拆分零件，逐个测试车轮能否独立转动。想用 AI 做游戏、产品展示或 3D 动画的朋友，可以从这篇入门。作者梳理了从建模到渲染的 6 个步骤、11 个核心术语，还附有可复用的提示词模板、按用途选参数的速查表和 5 个常见翻车案例的解决办法。",
+      "date": "2026-12-31",
+      "title": "想让生活型个人AI助手记住你的喜好经历，却总出现记混话题、回忆错重点的问题？作者用大模型直接总结记忆内容，替代人工分类或聚类，比如把聊配速训练、选跑鞋、半马饮食的内容，合并成「长跑与半马备赛」话题组，原子记忆准确率和召回率达90%以上。适合想搭建或优化生活型个人AI助手记忆功能的开发者，能少走人工搭建话题分类框架的弯路。你可以先把自己和AI的近期对话，用大模型合并成几个核心话题组，观察贴合度。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-28",
-      "title": "让 AI 优化 10% 和直接要求快 100 倍，得到的方案有什么不同？卡尔制作秦始皇陵的 3D 场景时，原本手动摆放一千个兵马俑要两天，按 AI 的建议用模板生成只需 3 分钟。算上制作模板的时间，首次使用实际提速约 4 倍。",
+      "date": "2026-12-31",
+      "title": "想搞懂大模型怎么做到参数超大却算得快？作者拆解了混合专家模型的核心逻辑，用Mixtral 8x7B举例，它总参数约47B，处理每个词只激活约13B参数，靠路由器选对应专家干活。适合刚接触大模型架构、想搞懂稀疏计算逻辑的学习者，能帮你跳过零散搜概念的弯路。你可以先试着对照文中的Top-2路由示例，算下两个选中专家的归一化权重。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-28",
-      "title": "脑子里连镜头怎么走都想好了，写提示词却连谁看谁都说不清？小歪拿洗发水、矿泉水和蒸鱼豉油当演员，用手机拍了场三人对手戏。想做 AI 短剧的朋友，可以跟着这篇教程，用 Codex 剪辑实拍素材、生成保留人物站位和运镜的黑白深度视频，再按秒编写提示词。从多人同框、一镜到底，到人物的表情、视线和台词配合，都有实操演示和可直接复用的提示词。",
+      "date": "2026-12-31",
+      "title": "想快速理清2026年AI的核心变化，却被零散的模型发布、技术新闻绕得晕头转向？作者整理了全年356条AI大事，只挑出会改变做事方式的四个观察，比如AI从回答单个问题，变成能接手整理文件夹这类完整办公任务。适合想跟上AI进展却没时间刷新闻的普通人，能帮你跳过无效信息，直接抓准实用变化。你可以先挑一家常用的AI公司，对照年表看看它今年新增了哪些能帮到你的功能。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-28",
-      "title": "用 AI 做视频，能不能指定第一帧，还让画面和声音一起生成？Sand.ai 正式开源了视频生成模型 MAGI-2。除了用文字描述场景，创作者还能用图片、视频和音频做参考，直接生成最高 720p、每秒 25 帧的有声视频。一起来看看效果如何！",
+      "date": "2026-12-31",
+      "title": "想在AI领域创业却摸不清实际节奏？作者用自己独立创业第一年的真实经历给出参考，他做的gpt-image开源项目拿到37k+星标，还登顶过全球开源项目日趋势榜第一，能看到实打实的落地路径。适合想入行AI创业、做开源项目的普通人，能避开盲目跟风找方向的弯路。你可以先梳理自己手头能启动的小项目，从一个细分需求开始尝试落地。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-28",
-      "title": "子木开源了搜索需求分析工具 Prompt Research，输入网址，就能梳理用户可能怎么问、AI 联网时可能搜什么，再按主题和搜索意图分组。做网站和内容运营的朋友，可以用一条命令把它装进 Codex，让 AI 结合研究报告、现有页面和产品文档，找出哪些内容需要补充、哪些需求值得单独建页，还能进一步挖掘外链建设和品牌推广的机会。",
+      "date": "2026-12-31",
+      "title": "总依赖Agent做调研试错，事后却记不清决策细节、攒不下实打实的经验？作者对比了AI对话时代和Agent时代的思考差异，点出我们看似能低成本试更多方向，实则缺了在不确定性里为判断下注的沉淀过程。常靠Agent处理数字工作、复盘时只剩零散AI资料的人，可以对照梳理自己的思考变化。下次遇到需要拿主意的事，先自己写一遍核心判断再交给Agent执行。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-28",
-      "title": "今天熬夜折腾的流程，下个模型可能一句话就搞定，那干脆「大睡半年」再学 AI？老金建议，先挑一个真实需求，用 AI 做出第一版，拿给真正需要的人试。模型可以随时换，但对用户需求的理解、对结果好坏的判断，得靠自己在一次次实践中积累。",
+      "date": "2026-12-31",
+      "title": "内向者怕露脸、怕社交，怎么打造个人品牌？作者给出的方法是不用当网红露脸，靠文字输出就行，比如Justin Welsh靠写通讯和帖子，做成了千万美元的一人企业，每天只工作几小时。适合想做个人品牌却怕社交、不想露脸的内向者，能帮你避开硬逼自己当网红的弯路。你可以先拿出纸笔，写下3个塑造你思维的人，开始梳理自己的知识签名。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-28",
-      "title": "Simonlin 开源了一款微信聊天复盘工具，拿自己近半年的 8,994 条聊天记录实测，让 AI 梳理思想变化、关注点转移和言行反差，每条判断都附上真实日期和聊天原话。除了个人成长，还能复盘与伴侣、家人、同事的沟通习惯，找出反复出现的矛盾和自己忽略的盲点。文中附有电脑端实操教程，手机用户准备 5 到 10 张脱敏聊天长截图，搭配现成提示词就能试。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "AI 三分钟就能写出一篇好文章，为什么我们反而越来越难从创作中获得快乐？薛临风用一张图回顾了 2026 年的 79 件 AI 大事，也道出了这一年的矛盾感受——一边目瞪口呆，一边兴味索然。",
+      "date": "2026-12-31",
+      "title": "你是不是常遇到智能体说任务完成了，实际却没做好的情况？文中提到可以用独立的验收环节来核实，比如让专门的智能体验收员调用工具查证，像核对研究简报的引用链接是否真实有效，避免被表面的完成报告误导。这篇内容适合做智能体开发和测试的工程师看，能帮你少走“只靠智能体自报完成状态”的弯路。你可以先给手头的智能体验收环节做个小检查，看看它判断通过时依据的是不是实际查证的内容，还是只有智能体自己的总结。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 39,
+  "count_7d": 40,
   "updates_7d": [
+    {
+      "date": "2026-12-31",
+      "title": "想让生活型个人AI助手记住你的喜好经历，却总出现记混话题、回忆错重点的问题？作者用大模型直接总结记忆内容，替代人工分类或聚类，比如把聊配速训练、选跑鞋、半马饮食的内容，合并成「长跑与半马备赛」话题组，原子记忆准确率和召回率达90%以上。适合想搭建或优化生活型个人AI助手记忆功能的开发者，能少走人工搭建话题分类框架的弯路。你可以先把自己和AI的近期对话，用大模型合并成几个核心话题组，观察贴合度。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "想搞懂大模型怎么做到参数超大却算得快？作者拆解了混合专家模型的核心逻辑，用Mixtral 8x7B举例，它总参数约47B，处理每个词只激活约13B参数，靠路由器选对应专家干活。适合刚接触大模型架构、想搞懂稀疏计算逻辑的学习者，能帮你跳过零散搜概念的弯路。你可以先试着对照文中的Top-2路由示例，算下两个选中专家的归一化权重。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "想快速理清2026年AI的核心变化，却被零散的模型发布、技术新闻绕得晕头转向？作者整理了全年356条AI大事，只挑出会改变做事方式的四个观察，比如AI从回答单个问题，变成能接手整理文件夹这类完整办公任务。适合想跟上AI进展却没时间刷新闻的普通人，能帮你跳过无效信息，直接抓准实用变化。你可以先挑一家常用的AI公司，对照年表看看它今年新增了哪些能帮到你的功能。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "想在AI领域创业却摸不清实际节奏？作者用自己独立创业第一年的真实经历给出参考，他做的gpt-image开源项目拿到37k+星标，还登顶过全球开源项目日趋势榜第一，能看到实打实的落地路径。适合想入行AI创业、做开源项目的普通人，能避开盲目跟风找方向的弯路。你可以先梳理自己手头能启动的小项目，从一个细分需求开始尝试落地。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "总依赖Agent做调研试错，事后却记不清决策细节、攒不下实打实的经验？作者对比了AI对话时代和Agent时代的思考差异，点出我们看似能低成本试更多方向，实则缺了在不确定性里为判断下注的沉淀过程。常靠Agent处理数字工作、复盘时只剩零散AI资料的人，可以对照梳理自己的思考变化。下次遇到需要拿主意的事，先自己写一遍核心判断再交给Agent执行。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "内向者怕露脸、怕社交，怎么打造个人品牌？作者给出的方法是不用当网红露脸，靠文字输出就行，比如Justin Welsh靠写通讯和帖子，做成了千万美元的一人企业，每天只工作几小时。适合想做个人品牌却怕社交、不想露脸的内向者，能帮你避开硬逼自己当网红的弯路。你可以先拿出纸笔，写下3个塑造你思维的人，开始梳理自己的知识签名。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "你是不是常遇到智能体说任务完成了，实际却没做好的情况？文中提到可以用独立的验收环节来核实，比如让专门的智能体验收员调用工具查证，像核对研究简报的引用链接是否真实有效，避免被表面的完成报告误导。这篇内容适合做智能体开发和测试的工程师看，能帮你少走“只靠智能体自报完成状态”的弯路。你可以先给手头的智能体验收环节做个小检查，看看它判断通过时依据的是不是实际查证的内容，还是只有智能体自己的总结。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "明明写了让玩偶先落在枕头上再滚进怀里，生成的视频却总让它走错路线，改多少遍描述才够？卡尔拍短片时，先用鼠标圈出床头，边说边指定兔子的位置，再用简易的三维场景演练它怎么滚下来，最后只重做了出错的两秒。适合反复调整镜头、又不想每次都重新生成整段视频的朋友。下次碰到复杂动作，先用一张参考图把起点、落点和镜头移动路线演一遍，确认走位再做成片。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "找爆款选题总靠手动刷平台，等你发现时内容早就被抄烂了？这套全自动跨平台爆款扫描雷达，不用登录个人社媒账号，能一键扫完10大平台，按各平台内容半衰期自动过滤老帖水帖，实跑时曾从219条数据里精准筛出94条近期起量黑马。适合做内容的个人创作者，能省掉挨个刷平台找选题的无效功夫。你可以先领免费额度，用自己赛道的关键词跑一次扫描，看看能不能挖到还没被广泛传播的潜力爆款。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "想玩AI搞创作，该从写春联、做小游戏入手，还是直接挑战拍短片？这篇把今年11场AI线下切磋的真实体验串了起来，就拿拍短片来说，提前改几句别扭的台词，能省掉后期调配音口型的不少麻烦。刚接触AI创作、想找同好一起动手、怕自己闷头走弯路的朋友都能看。里面有不同城市参与者的真实踩坑经验，也有从简单玩法到复杂创作的逐步尝试路径。先从自己感兴趣的小内容练手，再慢慢尝试更复杂的创作，别一开始就硬啃高难度项目。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "想搞懂AI今年到底变了啥、该追新模型还是先搭工具、又怕踩泡沫的坑？这篇顺着AI写代码的演变串起全年关键变化，从模型迭代到成本下降，再到智能体怎么自己干活，还有AI参与研发下一代AI的进展。适合想跟进AI趋势、做AI应用开发、好奇技术落地边界的朋友。里面有实际使用数据、工程方向变化和行业判断，能帮你把零散的AI新闻放回完整脉络里。先看真实落地的进展，再判断要不要追热点，别被短期情绪带偏。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "想做复古电视整活视频，该自己剪、用模板套，还是找工具生成？这篇把完整制作思路串成了清晰流程，从拆解老电视广告的核心元素，到先做7秒小样确认质感再铺开全片，还整理了实操中踩过的常见坑。适合想做账号整活内容、对复古风视频感兴趣的朋友。里面每一步都配了可直接复用的提示词，帮你把零散的创意落到具体操作里，不用自己瞎摸索。先跑通短样片确认效果，再做完整内容，避免返工浪费时间。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "总把照片分类这类重复活丢给大模型，既费额度还容易出错？翁家翌的实验给出了新思路：让AI写纯代码替代直接调用，它写出的237行认图代码，在百万张照片识物测试里，准确率比经典深度学习模型AlexNet高出近10个百分点。常做固定规则重复办公任务、刚接触AI工具的人都能参考。这套思路帮你避开每次都要喂素材、等结果的弯路。下次遇到同类重复活儿，试着让AI写段小程序打磨好再用，比每次直接让它处理更省心。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "公司用同一个 AI 助手查资料，怎么让销售看得到产品说明，又查不到还没公开的产品计划？老金拿两份练习材料，演示了怎么搭建助手、整理资料，再分别登录销售和产品经理的账号，用同一个问题核对回答和引用来源。适合准备给团队搭内部问答工具的朋友。文中还演示了怎么让新建的助手默认检查权限。正式导入公司资料前，先拿两个不同岗位的账号试一遍，既要看能查到什么，也要看哪些内容不会被带出来。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "昨天才纠正过的错，今天换个对话，AI 怎么又犯了？这篇对比了 Claude Code、Codex 等 4 款 AI 助手整理记忆的方式。某个项目独有的规矩，留在项目里就好。反复做对、步骤清楚、结果又能验证的操作，才值得整理成可复用的技能。文末还附了一张对照表，帮你判断哪些经验值得记，哪些可以让 AI 下次直接照着做。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "改了几行代码，等自动检查跑完却够吃顿午饭，时间都花在哪儿了？这个团队翻了一周的运行记录，发现两成测试是由修改标题或描述触发的，还有一项什么也没做的检查跑了 1,267 次。按改动范围挑选测试、让互不依赖的检查同时跑，几轮优化下来，从提交代码到可以合并，等待时间从 28 分钟降到了 7 分钟。文中每一步都附了可以直接发给 AI 的排查提示词。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "影视飓风已经在用 AI 操作动效软件了，能不能再往前走一步，让 AI 直接用代码做动画？宝玉拿一个 3 秒的片头做了演示。想让标题落得快一点、弹得轻一点，只改两行代码就能重新出片。说不清多快合适，还可以一次出三个版本对着挑。经常做片头、字幕动画和动态图表的朋友，可以看看哪些场景适合沿用现成模板，哪些可以直接交给 AI 写代码。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "同时开着好几个窗口让 AI 写代码，怎么避免它们互相覆盖，还能在一个地方看进度？作者分享了自己每天使用的编程工作台 T3。同一个项目里，每项任务各用一份独立的代码副本，改完再到同一个收件箱里逐份查看。文末附了分阶段的配置清单和现成的提示词，建议先用手上已经付费的一两款工具，做完两三个真实项目，遇到具体问题再添工具。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "同时开着五六个对话框，哪个任务做完了，哪个还在等你点同意，难道得挨个翻？新版 Claude Projects 让你在一个窗口交代工作，由 AI 负责分派任务、跟踪进度、汇总结果。特别值得一看的是它怎么决定何时打扰你。只有需要你拍板、任务完成，或尝试补救后仍然失败时，它才会发来提醒。正在做 AI 助手和协作工具的朋友，可以参考这套通知规则。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "只画出一颗鸡蛋滚动的路线，桌上的猫会有什么反应？字节跳动发布了世界模型 SeedWorld。演示里，猫的目光跟着鸡蛋移动，还伸出爪子去够它。另一段视频中，镜头在三扇门之间来回穿梭，门后的山林、雪村和庭院始终和初见时一样。做游戏和互动视频的朋友，可以对照这两段演示，看看哪些动作需要自己设计，哪些反应可以交给 AI 推演。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "几个 AI 助手同时开工，一个跑测试，整台电脑都卡住了，该换台配置更高的电脑吗？作者从一台电脑折腾到十几台虚拟机，后来发现，读写在线文档、整理数据这些日常任务，根本不用专门开台电脑。遇到大量测试，再临时租十几台云电脑一起跑，用完就释放。他还晒出了 22 天的账单，830 台临时云电脑，算力费用一共约 21 美元。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
     {
       "date": "2026-12-28",
       "title": "这篇零基础教程用一辆 F1 赛车演示了「先 2D 再 3D」的建模流程。先用白底图确定轮廓和比例，再让 AI 建模、拆分零件，逐个测试车轮能否独立转动。想用 AI 做游戏、产品展示或 3D 动画的朋友，可以从这篇入门。作者梳理了从建模到渲染的 6 个步骤、11 个核心术语，还附有可复用的提示词模板、按用途选参数的速查表和 5 个常见翻车案例的解决办法。",
@@ -143,106 +243,6 @@
     {
       "date": "2026-12-26",
       "title": "同一个 AI 应用里，日常闲聊、写代码、分析复杂数据，都用最贵的模型来处理，多少有点浪费。那能不能让 AI 自己判断，每个任务该交给哪个模型？这篇文章系统拆解了 5 种模型路由策略，正在开发 AI 应用，或被高昂调用成本困扰的朋友，可以看看如何在回答质量、响应速度和使用成本之间找到平衡。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "每次 Agent 犯错，都要靠人翻记录、找原因、改提示词。能不能让它自己复盘，从一次次失败中总结经验，越用越聪明？这篇万字长文系统拆解了 Agent 自进化的 6 个层级，并用一个搜索出错的案例，完整演示了如何在不更换、不训练模型的情况下，让 Agent 自己分析错误、改进提示词，再用全新的任务验证效果。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "搭建一个 AI 知识库只需要 30 分钟，让它真正好用却可能要花上 3 个月。明明资料都存进去了，为什么换个问法就搜不到，甚至还会拿着过期的资料回答问题？作者用动态图解拆解了 8 种RAG架构，从自动改写提问、筛选有效信息，到跨文档查找线索，每种方案都附有实际运行过程、适用场景和成本对比。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "周一让 AI 帮你排查了一次系统故障，到了周四，同样的问题再次出现，它还能记得上次的处理经验，主动发现问题并通知你吗？这篇文章以真实的智能体项目为例，拆解了如何让 AI 拥有长期记忆、主动执行任务、遵守权限规则，甚至在程序崩溃后接着干活。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "同一个项目，明明已经新开了对话，为什么 Claude 还能记得你之前定下的规矩，甚至记得曾经踩过的坑？这背后藏着一套很有意思的机制，一起来了解下！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "作者用一支 45 秒的动画短片《当世界不再刻薄》，把抽象的情绪拍出了画面感。这篇幕后复盘则从创意构思出发，横评了 6 款生图模型，拆解如何做出兼具 3D 立体感与手绘质感的画风，让角色跨越十几个场景不变脸，以及用可灵 4.5 实现丝滑一镜到底。文中有完整的提示词和运镜技巧，值得动画创作者细看。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "AI 智能体只是想读一个文件，却要唤醒整台虚拟机，再让它空转几分钟。随着越来越多的 Agent 开始承担视频生成、3D 渲染等高算力任务，这笔隐形成本也会越来越高。正在开发 Agent 应用的朋友，可以看看作者这套方案，以及它在实际落地中还需要解决哪些难题。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "还在同时开几个终端窗口，来回切换、盯进度、点审批？Claude Code 之父 Boris 已经很少使用命令行了，如今他 95% 的工作都在 Projects 中完成，只需交代目标，剩下的任务拆解、分工协作和代码审查大多交给 AI。宝玉整理了 Boris 最新的 12 条 Claude Code 使用心得，或许会对你有帮助！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "最近刷屏的《一只虾逃出了中国美术史》，45 秒内穿越水墨、青花瓷、刺绣、皮影等多种画风，这种丝滑的转场到底是怎么做出来的？卡尔用可灵 4.5 Preview 实测了 10 种脑洞大开的 AI 动画玩法，还把制作经验整理成了一个开源的「动画导演 Skill」。脑洞不少却不会写分镜的朋友，可以直接拿去试试！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "把这一年里印象最深的两件小事、一句自己说过的话，写进一首歌里，会是怎样一份年终礼物？Mona 从 ChatGPT 写给自己的年末来信中获得灵感，把整个创作过程整理成了一份零基础教程，从用 AI 写词作曲、调整唱法，到制作 MV、让画面跟着歌词讲故事，连提示词和剪辑素材都准备好了。这个年末，也来试着把自己的故事唱出来吧！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "戴着耳机躺在床上，动动嘴就能指挥电脑里的多个 AI 干活，还能随时听取工作汇报。袋鼠帝花了两天时间，做出了这样一款免费开源的桌面语音助手 LookOut。它能实时看懂电脑屏幕、听懂语音指令，帮你给Codex、Muse、Antigravity 等AI分配任务、跟进进度。整个开发和测试过程中，语音模型的调用费用只花了20元。想解放双手，或者自己动手开发语音交互应用的朋友，可以看看他的实现思路。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "一个 AI 智能体在排行榜上表现出色，就意味着可以放心把业务交给它吗？Fidian对20个主流评测基准进行了审计，结果发现，连负责给 AI 打分的「考官」都只有 5 个达标。作者重新梳理了 2026 年底的 AI 智能体评测全景图，覆盖编程、办公、科研等 12 大应用场景，并给出了 5 个评估维度。一起来看看！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "MiniMax 团队拆解了 AI 工作管家 Bunny 背后的设计思路：让 AI 自己协调任务、记住项目规则、处理日常返工，只在关键决策和最终验收时找人。如何让 AI 在节省时间的同时，也省下人的注意力？这篇值得一看。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "过去，Google DeepMind发布两代前沿模型要间隔 200 多天，如今却在 28 天内接连发布两款。谷歌的 AI 研发速度为什么突然变得这么快？宝玉整理了 Gemini 两位核心负责人在 a16z 播客中的深度访谈，揭秘谷歌如何通过研发团队协同、10 万名工程师及各岗位员工参与内测，将反馈周期从几个月缩短至一周。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "编程跑分超过了 GPT-6.3 Astra 的 Claude 5.6，能复刻此前那些刷屏的神级玩法吗？卡尔实测了 15 个案例，其中 6 个与 Astra 正面对比，结果却和跑分榜上的表现有些出入。最让人惊喜的是，免费版 Sonnet 5.6 仅用 22 分钟就做出了一款颇有《跑跑卡丁车》味道的网页游戏。文中附有完整提示词和成品演示，一起来看看！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "有没有发现，用 AI 查资料、解决问题的速度越来越快，但离开 AI，自己好像还是什么都不会？获取知识和真正掌握知识之间，还有很长一段距离。作者分享了一套利用 AI 快速进入陌生领域的六阶段学习法。从搭建知识地图、筛选最值得学习的 20% 核心知识，到通过真实项目练习、查漏补缺，逐步培养独立解决问题的能力。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "最近在海外刷屏的弧线转场短片，甚至连 Claude 新模型的发布视频都用上了这种构图。只要让不同画面的主体轮廓沿着同一条圆弧排列，就能实现丝滑转场。冷逸用 TapNow 实测了 8 种热门 AI 视频玩法，从城市宣传片到格斗场面、30 秒一镜到底的雪崩大片，完整展示了如何让多个 AI 分工完成分镜设计、素材生成、配乐和剪辑。每个案例都附有成片、制作过程和完整提示词，想找视频创作灵感的朋友可以直接拿去试试！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "明明脑子里想得很清楚，一开口却越说越乱，讲了半天，对方还是没抓住重点。到底怎样才能把复杂的想法讲得既简洁又有说服力？曾为多位 CEO、创业者和投资人提供表达辅导的 Michael Hewitt，分享了一套五步表达法。无论是日常汇报、产品介绍还是公开演讲，都可以跟着文中的练习，试着把自己最想表达的观点浓缩成一句话。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "作者把自己儿子暑假做的交互网页交给AI，做出了一套包含66秒 3D 讲题微课、海报和PPT的完整课件。通过代码生成动画，让抽象的几何推导过程直观呈现，发现错误还能局部修改，无需重新生成。文中附有完整提示词、成品展示和踩坑记录，除了老师和家长，经常做工作汇报、产品演示的朋友也能从中找到灵感。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "AI 产品演示时效果惊艳，一接入企业真实的业务系统却处处碰壁。为了解决这个问题，越来越多人开始关注 FDE（前置部署工程师）这一岗位。他们既要懂技术，也要深入客户业务，推动 AI 产品真正落地。作者整理了一份包含 15 个学习阶段的 FDE 成长路线图，每个主题都配有免费学习资料。想转型 AI 应用开发的朋友，可以对照这份清单查漏补缺。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
